@@ -1,0 +1,79 @@
+(footprint "MK1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "MK1"
+		(at 0 -2.2 0)
+		(layer "F.Fab")
+		(uuid "ce6b8a40-45de-5af2-81b0-cba107a6588a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "electret microphone (mono, ALC5686 input)"
+		(at 0 2.2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4c65319-b1b2-5126-858c-0dfe60484915")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "727e6674-6c90-5192-95ab-5608e4d7667f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "round brass capsule, top face ~3.2 mm (3.0-3.5 mm), same size as the H4 ring; position corrected from (6.52, 50.26): several photo passes each put it 0.65-0.7 mm further -x / -y (converted mean, spread 0.45 mm); diameter kept at 3.2 (several photo passes read 3.5-4.0 from angled shots, one photo pass 3.4)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "46b1b45d-02cc-5f6c-bfdd-87c576fabf92")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5d978b7-9321-5b80-9679-91950a4bbce2")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.6 -1.6)
+		(end 1.6 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ece8153a-2185-5781-babe-0fe70d9b4783")
+	)
+	(embedded_fonts no)
+)

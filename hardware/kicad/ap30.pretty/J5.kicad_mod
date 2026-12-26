@@ -1,0 +1,79 @@
+(footprint "J5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J5"
+		(at 0 -7.7 0)
+		(layer "F.Fab")
+		(uuid "4850700a-f3a2-5ac2-85a0-548b17045cb6")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "microSD slot"
+		(at 0 7.7 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b5c11a98-3b32-5b41-82b5-6bd5c5fdf520")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef06b692-3a4b-58de-8376-d07a24289e5e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "microSD slot (card opening at the right edge)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b339900c-a099-50da-b8a7-309af2447b39")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e9de35ab-c637-5389-8ac6-7a5833a3af77")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -7.1 -7.1)
+		(end 7.1 7.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4d9e5409-b4ae-5b40-866d-44badb4d0d5c")
+	)
+	(embedded_fonts no)
+)

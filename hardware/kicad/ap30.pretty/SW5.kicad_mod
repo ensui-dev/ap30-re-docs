@@ -1,0 +1,79 @@
+(footprint "SW5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "SW5"
+		(at 0 -2 0)
+		(layer "F.Fab")
+		(uuid "3de1665a-4946-55f8-ad81-2565ecb1091a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "tact switch (ladder key)"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "140cf127-3b83-5e6b-97d5-f2dd3772f30a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eed55837-49a4-5916-8338-955adccccad5")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "tact switch"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b4afcec1-a9a6-5110-a59b-6c3ae741c7e6")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "10a5eb57-16d0-5946-ab0a-d507cc3ead8f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.4 -1.4)
+		(end 1.4 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ee3420c6-bbd3-505e-a3f8-8ee018f467c3")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,79 @@
+(footprint "R6"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R6"
+		(at 0 -1.1 0)
+		(layer "F.Fab")
+		(uuid "b01ffed2-67a2-5a6a-a3d4-f0ca473050b4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "0402 passive by D18 (R or C?)"
+		(at 0 1.1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5345acb3-96da-569a-8ccd-c63276a3fd11")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "532e7344-27e8-53a5-81d2-0072755610e6")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "vertical 0402 sharing a silk box with D18 (one photo pass); resistor or capacitor not read (one photo pass calls the 0402 beside an 88 near SW2 a cap)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "179f42f9-c3c2-5e32-a9bb-35db1fe0016a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f300462c-8012-5234-9d3e-1740a12d0284")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.25 -0.5)
+		(end 0.25 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7eeb0512-6cc0-5e8d-af7b-0f8b01808604")
+	)
+	(embedded_fonts no)
+)

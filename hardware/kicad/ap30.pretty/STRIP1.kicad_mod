@@ -1,0 +1,79 @@
+(footprint "STRIP1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "STRIP1"
+		(at 0 -9.475 0)
+		(layer "F.Fab")
+		(uuid "168602ce-11fb-561e-a3e9-bbba8db8076d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "gold edge strip (shell ground contact?)"
+		(at 0 9.475 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "05f58c4a-1e08-5468-8db4-d8ff4d648454")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45d4bd5b-ad53-5945-958e-22b62b47375e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "gold edge strip (shell ground contact?)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96524b11-9711-5e20-becd-cd50882e7630")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ca85eba4-1dad-55e0-9e42-b8cff6ef0d94")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.875 -8.875)
+		(end 0.875 8.875)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2376c634-8db0-5c07-a2e2-db2f0599242b")
+	)
+	(embedded_fonts no)
+)

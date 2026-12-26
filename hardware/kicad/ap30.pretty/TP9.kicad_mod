@@ -1,0 +1,74 @@
+(footprint "TP9"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "TP9"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "7b7cfc58-8e56-5ad1-83a1-c633e76da4f0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "test pad SCL"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "49fe33b9-61fa-57ed-928a-57f4dd4580f8")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7963a2f-83fd-56be-8e1c-cb166eb39fa4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "SCL, round gold pad in a row above U19 (several photo passes); mean of 3, spread 0.2 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f0eabee4-8ae6-5459-9f99-715333f1eef0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "01e98b33-505f-5ebc-9970-458575123164")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "8ec87113-0b8b-5072-918b-af4b8052015f")
+	)
+	(embedded_fonts no)
+)

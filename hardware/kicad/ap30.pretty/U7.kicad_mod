@@ -1,0 +1,79 @@
+(footprint "U7"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U7"
+		(at 0 -1.85 0)
+		(layer "F.Fab")
+		(uuid "f8aed875-4bb2-52d8-91b5-b278d96e7d9a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "WSP6580Q? audio switch"
+		(at 0 1.85 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7a4b745-7e79-5715-b127-6c034dd0b50b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e3a5ba8-56b2-5eb4-8bef-5f12d2c83635")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "A80Q QFN-16; body 1.8 x 2.5 mm, long axis y (several photo passes: 1.8 x 2.5-2.6); position kept (one photo pass + 2 mean converts to 6.02, 41.97 = 0.1 mm off)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0fbc27f3-4c6d-53f0-8f2c-7add92fea56a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f9928059-df2c-5862-b3ef-b9054f7ed674")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.9 -1.25)
+		(end 0.9 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "57cb5f79-5a58-50a7-9ee3-58b441df17bd")
+	)
+	(embedded_fonts no)
+)

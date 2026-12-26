@@ -1,0 +1,79 @@
+(footprint "R2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R2"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "713a4cac-1d2e-55c0-9ec2-ce396fdfb71f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "0 ohm jumper (by U5 / U21)"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "08ea60a5-2da2-59fb-9a8f-f9c221f17445")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "685c630e-20a5-5e1a-95ae-e8fa2e7e6514")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "second 0 ohm jumper (0603) by U5's top-left corner near U21 (one photo pass only; position marked [?] by the reader)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "47acbee8-0a3c-5ecd-89d8-88c0e5a62459")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96b033ca-8cbd-5c15-afc7-0c2416fe8e84")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.8 -0.4)
+		(end 0.8 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f3049cf9-2b93-5d51-8ecc-4b9929cd52b3")
+	)
+	(embedded_fonts no)
+)

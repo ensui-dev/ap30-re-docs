@@ -1,0 +1,74 @@
+(footprint "TP2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "TP2"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "7cda813e-4163-50be-ba44-694ecc70f093")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "test pad G"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7fcdf1cb-0627-51b1-b26f-99f04b0f496f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5a99741e-80b6-5097-821a-f417ea5a22a0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "G (beside CLK)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81d2c86a-39a7-5128-b159-529759e2a8d6")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68b4d4f1-2ef6-50ca-9b47-1bfa29737601")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "7082c054-36e5-501c-aaec-e4e1550fd0d4")
+	)
+	(embedded_fonts no)
+)

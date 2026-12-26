@@ -1,0 +1,79 @@
+(footprint "R3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R3"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "7ddbd188-3321-544a-9c5e-1d50d70b08d7")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "0 ohm jumper (between U15 and Q1)"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86be4aa2-64d3-5767-a443-346230bc83ed")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "340bcb44-3125-5faf-b2bb-4eb12880518d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "0 ohm jumper (black 0603, marking 0), horizontal, between U15 and Q1, with a 0603 cap just -x of it (one photo pass, +-1 mm; several photo passes confirm the part)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a18770cf-92d0-5a49-9767-6ea7ff28698b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f99b4e3f-8348-59f7-9b54-521dd8288f97")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.8 -0.4)
+		(end 0.8 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3adab8f1-6a5e-5732-a327-6ed1fd806a95")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,79 @@
+(footprint "AREA2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "AREA2"
+		(at 0 -3.65 0)
+		(layer "F.Fab")
+		(uuid "8ae2a123-8443-5ee1-81b7-1c0f627d9b8e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "passive block / 2 x 6 array of 0201-0402"
+		(at 0 3.65 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5535d18a-56c3-56c3-aa34-23e4d5d7d15b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cd37d9cd-9934-553a-8dd1-cfdd4f2b246c")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "passive block / 2 x 6 array of 0201-0402 parts between the J4 right-column legs and the edge; two J4 legs run into it (one photo pass ARRAY-A, one photo pass NEW-A-5; spread 0.04 mm)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2429709b-192d-5134-9fa6-79edd5363e4b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dda53a03-83ef-54c1-b432-a221fd3d4c9d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.05 -3.05)
+		(end 1.05 3.05)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d579c13d-e334-5cc0-b95b-9df2fdff1594")
+	)
+	(embedded_fonts no)
+)

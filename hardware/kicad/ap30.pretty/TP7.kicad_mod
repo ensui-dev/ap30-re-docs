@@ -1,0 +1,74 @@
+(footprint "TP7"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "TP7"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "6cc6970e-97e4-5059-b448-56c2ae467c1b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "test pad P"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c9d7ffa8-6257-5946-b766-e87b86379802")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8c1b7389-7a77-5231-9959-32ac8bbbc197")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "P, solid round gold pad (one photo pass); mean of several photo passes (spread 0.3 mm); one photo pass (low) (31.81, 9.59)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d761d4f5-ab24-5f36-a8dd-0743d97c8cda")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "381fdb38-2017-57ff-9627-33d6eb02a37a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "20175c7b-c14a-5aef-82c3-ec57e3a03104")
+	)
+	(embedded_fonts no)
+)

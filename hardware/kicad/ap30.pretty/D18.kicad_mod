@@ -1,0 +1,79 @@
+(footprint "D18"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "D18"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "e3619b6b-b985-5433-bf07-5bca447830b6")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "88 TVS? (SW4 ladder node)"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5728d67f-bd75-5710-8689-5ae08cdab1ed")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eeca46ba-e73b-5b06-9eb4-f04b8c61580b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "88 SOD-523 by SW4, on the SW4 ladder node (one photo pass); one photo pass's 88 'right of SW2 next to a 0402 cap' may be this part; checked 2026-12-06 on rectified A_front: no 88 within 5 mm right of SW2, so one photo pass's '88 right of SW2 next to a 0402 cap' is this part (it shares a silk box with a 0402 cap)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d560a4f4-179e-549b-9907-dafe81f7224b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "833faf47-6762-570e-a2eb-c561eb56fc8f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.6 -0.4)
+		(end 0.6 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "30eaa6a4-a9f4-5fd3-8762-b380ec7b2944")
+	)
+	(embedded_fonts no)
+)

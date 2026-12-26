@@ -1,0 +1,79 @@
+(footprint "AREA3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "AREA3"
+		(at 0 -1.2 0)
+		(layer "F.Fab")
+		(uuid "f3068b01-5396-5351-9bcc-ae458509d9cd")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "4-part row by MK1 / H4 (88 or black part"
+		(at 0 1.2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a9c82331-cd89-59ee-ae29-7eb223ceca7c")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "22042643-ad04-558a-8203-6c546b3f4857")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "4-part row by MK1 / H4 (88 or black part, cap, resistors; order differs between several photo passes); the edge bundle fans into its top pads (one photo pass), vias below it; mean of 3, spread 0.3 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe02b83a-699b-5c81-863d-e15c6165e336")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3cb78dcd-e52e-5159-bfdc-382a384f2b6c")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.8 -0.6)
+		(end 1.8 0.6)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7ab263a6-f161-55ba-b4d0-1e45e621b08d")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,79 @@
+(footprint "U15"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U15"
+		(at 0 -1.4 0)
+		(layer "F.Fab")
+		(uuid "32ef1a8d-6910-520b-97f1-fcca58475b15")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "LDO? SOT-23-5"
+		(at 0 1.4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed7df5f2-8194-5ba4-9adf-95bcf6b5b6fd")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54afa41e-23e3-5dfb-afb2-379cf2cb0446")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "D00HAV SOT-23-5 (by the coax tab); long axis vertical: 3 leads at larger x, 2 at smaller x (one photo pass); was 3.2 x 2.2 rot 0; position kept (one photo pass alone, its side-B fit is +-1 mm); re-measured 2026-12-06 on rectified B_front_xray: body x 25.2-26.6 / y 0.8-4.3, 2 leads at smaller x, 3 at larger x (matches one photo pass): +-0.6 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f1a71959-8cca-5eb7-9c2e-ec48ba54dc51")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1a6c1450-2dec-50d5-a5f4-1e94c3c6deff")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.5 -0.8)
+		(end 1.5 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0c57f8a9-c020-5800-a0b9-780fda6306fd")
+	)
+	(embedded_fonts no)
+)

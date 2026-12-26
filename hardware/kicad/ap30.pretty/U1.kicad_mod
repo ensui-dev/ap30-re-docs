@@ -1,0 +1,79 @@
+(footprint "U1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U1"
+		(at 0 -4.15 0)
+		(layer "F.Fab")
+		(uuid "e3401d5b-401e-560b-bcec-64aaa939eb1b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "RKNanoD-G"
+		(at 0 4.15 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "203cbf6d-16e7-5ceb-83e9-725956812c97")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "601e7663-57c1-506a-a0aa-452b4657e311")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "RKNanoD-G LFBGA121"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4155d5f3-d9a3-5b3a-872e-b4dce31a693d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44c382df-97a6-5f31-932b-5649fdd6505f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.5 -3.55)
+		(end 3.5 3.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "56160734-110f-50d3-9a1f-8d1a083982cd")
+	)
+	(embedded_fonts no)
+)

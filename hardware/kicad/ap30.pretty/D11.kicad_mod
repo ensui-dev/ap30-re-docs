@@ -1,0 +1,79 @@
+(footprint "D11"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "D11"
+		(at 0 -0.95 0)
+		(layer "F.Fab")
+		(uuid "555729fa-254f-594f-9330-f6892a88c337")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "88 TVS? (by J3 tabs)"
+		(at 0 0.95 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e7307d8d-64b4-531a-9b4f-4b0a789cad2d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "07a2078a-2547-50a5-a436-18a6406a50c5")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "88 at J3's housing corner / over J3's two tabs (several photo passes); mean, spread 0.1 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86107f4f-9d46-5947-9713-9879ab004974")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "efa4974c-c6e7-5898-bc75-e721a40f5ca7")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.6 -0.35)
+		(end 0.6 0.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a3c524e3-3a24-544c-870a-8acdbf8f3e02")
+	)
+	(embedded_fonts no)
+)

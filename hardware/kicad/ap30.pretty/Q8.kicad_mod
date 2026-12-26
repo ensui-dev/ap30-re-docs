@@ -1,0 +1,79 @@
+(footprint "Q8"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "Q8"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "0f717a94-542b-579d-abcc-51ec51522091")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "3T small transistor? (SOT-23 / SC-70 class)"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27ba9851-77f7-5c9c-996b-c14291eed165")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae5c53cd-d36c-5cb8-8923-71b5bdf44729")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "second 3T, right edge (one photo pass only, +-1 mm)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9239d562-a25b-5a25-a882-fa3bd540aaee")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b4daa638-8302-5ffc-96c4-6db517789e5a")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.4 -0.4)
+		(end 0.4 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5e141ab3-8826-59f8-9548-881c03f3d2a5")
+	)
+	(embedded_fonts no)
+)

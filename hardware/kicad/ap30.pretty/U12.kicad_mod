@@ -1,0 +1,79 @@
+(footprint "U12"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U12"
+		(at 0 -1.525 0)
+		(layer "F.Fab")
+		(uuid "76176440-bd34-5038-837f-52908092d874")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "unknown SOT-23-5"
+		(at 0 1.525 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ba68e1d6-df15-57fe-a9bd-f617a4ecb4cf")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "91abcfc5-0bc2-5c1b-806c-5bf9ef3631e1")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "S2ZQ SOT-23-5, long axis vertical, BELOW U11 (+y), not above (several photo passes); mean of 2, spread 0.45 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b10039e9-38d1-543f-a15b-53656d259d5f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0f4e16a1-7f7c-5e7e-8a6f-0b8bc7617dcf")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.55 -0.925)
+		(end 1.55 0.925)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9df638c9-c467-5983-861a-ba54edaeb909")
+	)
+	(embedded_fonts no)
+)

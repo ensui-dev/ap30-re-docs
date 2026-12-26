@@ -1,0 +1,79 @@
+(footprint "Q4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "Q4"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "97e65b84-4688-5cc8-8f70-e0e7360622d2")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "4J small transistor? (SC-70 class)"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fded5111-9ebc-588b-a964-dfe287d656f8")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d852689d-22e3-58a4-9f12-0602d4f936af")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "4J (upper of the pair), SC-70 class (several photo passes); mean of 3, spread 0.6 mm; size from the one photo pass grid"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c31e51a9-a299-5ed8-992d-b09808482055")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8e63a2de-1a28-5754-876b-7666744d6d87")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.45 -0.4)
+		(end 0.45 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "13e619b4-9ce5-5977-8d2e-25823fdbfacd")
+	)
+	(embedded_fonts no)
+)

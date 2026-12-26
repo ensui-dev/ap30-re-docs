@@ -1,0 +1,74 @@
+(footprint "TP4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "TP4"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "7c06c1c6-8d24-533e-922e-a56bc6928b11")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "test pad TX"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b912e664-2565-5680-b829-66c296a3d12e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68b2a543-c4ac-53b9-9d4f-c26c333dad3e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "TX; moved from (8.65, 17.18): one photo pass pad centroid on the grid image + offsets from CLK in (high); one photo pass (own fit, +-1 mm) also says larger x (10.11, 17.71): one photo pass used as the better-founded value"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4513ad85-1be1-5be2-886c-aee05d979abe")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a7d589af-4a24-5a33-a7ab-a88971d3908b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "cbce8a72-76f3-563a-a4a8-90d567d0c25e")
+	)
+	(embedded_fonts no)
+)

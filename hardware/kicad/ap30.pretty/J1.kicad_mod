@@ -1,0 +1,79 @@
+(footprint "J1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J1"
+		(at 0 -6.6 0)
+		(layer "F.Fab")
+		(uuid "7569a7e3-68c6-56df-91be-d14a0d07ec36")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "display FPC 22-pin"
+		(at 0 6.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "03c04525-11ef-5b5e-8edb-2d8311227022")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5062fdf5-bc4a-555d-8760-2016febeb921")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "display FPC 22-pin (vertical, pin 1 at the top)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d32177c3-68c1-5fd5-a15f-931494450d12")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "811609d2-4307-54af-b295-635aee210e16")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.7 -6)
+		(end 1.7 6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "291a3ea2-7211-53f0-b5cb-b283f04086a3")
+	)
+	(embedded_fonts no)
+)

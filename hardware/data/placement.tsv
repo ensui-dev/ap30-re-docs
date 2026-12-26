@@ -1,0 +1,129 @@
+# AP30 board placement, measured on the rectified flat photos (a photo alignment script: side A,
+# side B; 29.0 px/mm, cross-checked: RKNanoD 7.0 x 7.1 mm, CS43198 4.85-5.0 mm, ALC5686 6.0 mm, USB-C shell
+# 9.0 mm vs 8.94 mm standard). Frame: front view (side A up), origin = board top-left corner, x right, y down, mm.
+# Board 42.55 x 56.55 mm [AP30 photo, +-2 %] (refit 2026-11-30: edge lines, no rotation; side B = least squares over 4 holes + 3 edges).
+# Accuracy: side A about +-0.3 mm, side B about +-0.6 mm (hole residuals 0.3-0.6 mm) [AP30 photo, rectified].
+# side: F = side A (HT9102), B = side B (HDS_YXJ); w / h = body (or courtyard for mechanics) in the front view; rot in degrees.
+# kind: ic | conn | xtal | mech | pad | hole | area   (hole = mounting hole, ring outer diameter in w)
+# ref	side	x	y	w	h	rot	kind	note
+H1	F	6.26	1.43	3.0	3.0	0	hole	top-left (A view)
+H2	F	36.88	2.18	3.0	3.0	0	hole	top-right (A view)
+H3	F	41.19	44.80	3.0	3.0	0	hole	right edge (A view)
+H4	F	2.58	50.32	3.0	3.0	0	hole	bottom-left (A view), next to MK1 on side B
+H5	F	21.61	38.79	3.0	3.0	0	hole	centre (copper ring both sides)
+U1	F	13.36	17.49	7.0	7.1	0	ic	RKNanoD-G LFBGA121
+U2b	F	13.90	5.85	11.0	9.8	0	area	empty eMMC BGA footprint (silk outline)
+U2	F	22.43	4.66	5.2	7.6	0	ic	storage LGA-8 (long axis vertical)
+U3	F	26.84	4.37	2.6	3.0	180	ic	AT85163S MSOP-8 (with leads); mounted rotated 180 deg: marking upside down in the front view, pin 1 = the lead next to Y5 (one photo pass; one photo pass)
+Y5	F	29.07	5.32	1.5	3.2	270	xtal	RTC crystal; rot was 90: +180 because its marking is upside down like U3 (one photo pass); marking AQQT or A00T (one photo pass)
+U5	F	5.99	32.61	6.0	6.0	0	ic	ALC5686 QFN-48
+U4	F	21.53	33.24	5.0	5.0	0	ic	CS43198 QFN-40
+Y2	F	21.37	27.74	3.0	2.5	0	xtal	24.576 MHz
+U9	F	22.35	24.36	3.6	2.2	0	ic	4576 QFN-16 (with pads)
+U8	F	16.9	28.2	3.0	1.5	0	ic	7227 (with pads)
+Y1	F	11.01	25.68	2.3	1.5	0	xtal	24.000 MHz (SoC)
+Y3	F	12.91	30.03	1.75	1.5	90	xtal	24.000 MHz (Realtek)
+D1	F	11.41	35.80	1.4	2.6	90	ic	SL SOD-123 (left)
+D2	F	12.91	35.83	1.4	2.6	90	ic	SL SOD-123 (right)
+TP12	F	12.35	32.17	0.9	0.9	0	pad	round copper pad
+TP13	F	12.33	33.67	0.9	0.9	0	pad	round copper pad, 1.5 mm below TP12 (one photo pass)
+U21	F	5.63	27.10	2.0	2.5	0	ic	dark square part by U5 (unidentified; not in the marking table yet); = a 2-terminal moulded part, almost certainly a power inductor (metal terminations on two opposite edges; one photo pass, one photo pass); ref kept
+U16	F	33.39	28.84	1.6	2.9	90	ic	D00HAV SOT-23-5 (text vertical); x corrected from 34.25 (one photo pass grid 34.0 and one photo pass 34.1 agree; converted, spread 0.05 mm)
+STRIP1	F	41.72	29.84	1.75	17.75	0	area	gold edge strip (shell ground contact?)
+J1	F	1.91	17.51	3.4	12.0	0	conn	display FPC 22-pin (vertical, pin 1 at the top)
+SW1	F	38.70	14.36	9.0	12.5	0	mech	ALPS encoder metal frame (side A part)
+U19	F	32.52	21.51	3.0	2.0	0	ic	unmarked 8 gull-wing (leads on the short sides)
+SW2	F	9.48	39.25	3.5	3.2	0	mech	tact switch
+SW3	F	2.40	46.28	3.0	3.0	0	mech	tact switch
+SW4	F	16.11	46.22	3.5	3.2	0	mech	tact switch
+SW5	F	30.34	45.16	2.8	2.8	0	mech	tact switch
+SW6	F	37.07	39.93	2.8	2.8	0	mech	tact switch
+SW7	F	9.54	53.06	3.5	3.2	0	mech	tact switch
+SW8	F	18.54	53.28	3.5	3.2	0	mech	tact switch
+SW9	F	25.84	53.46	3.5	3.2	0	mech	tact switch
+U17	B	30.57	5.85	4.25	4.25	0	ic	JieLi QFN-32
+Y4	B	34.19	7.03	2.5	2.0	0	xtal	24.000 MHz (BT)
+U15	B	25.90	2.55	1.6	3.0	90	ic	D00HAV SOT-23-5 (by the coax tab); long axis vertical: 3 leads at larger x, 2 at smaller x (one photo pass); was 3.2 x 2.2 rot 0; position kept (one photo pass alone, its side-B fit is +-1 mm); re-measured 2026-12-06 on rectified B_front_xray: body x 25.2-26.6 / y 0.8-4.3, 2 leads at smaller x, 3 at larger x (matches one photo pass): +-0.6 mm
+Q1	B	17.96	3.23	1.75	1.75	0	ic	AFCP SOT-23
+J6a	B	13.84	3.00	2.0	1.5	0	pad	BAT+ pad
+J6b	B	10.36	3.16	2.0	1.5	0	pad	BAT- pad
+J6c	B	7.60	3.68	2.0	1.5	0	pad	NTC pad (under the wires)
+TP1	B	14.57	10.14	0.8	0.8	0	pad	CLK
+TP2	B	13.39	10.17	0.8	0.8	0	pad	G (beside CLK)
+TP3	B	8.54	12.91	0.8	0.8	0	pad	G (single)
+TP4	B	9.50	17.30	0.8	0.8	0	pad	TX; moved from (8.65, 17.18): one photo pass pad centroid on the grid image + offsets from CLK in (high); one photo pass (own fit, +-1 mm) also says larger x (10.11, 17.71): one photo pass used as the better-founded value
+U18	B	29.48	15.01	2.0	1.5	0	ic	L2AOU DFN
+Q3	B	29.38	17.76	1.6	2.9	0	ic	K2N SOT-23 (below U18)
+SW1b	B	40.16	13.82	5.0	5.0	0	mech	encoder rotor (side B view, black D-hole)
+J5	B	35.09	31.07	14.2	14.2	0	conn	microSD slot (card opening at the right edge)
+AREA1	B	14.50	20.91	27.4	32.25	0	area	side B silk outline (traces only, no parts); x extent corrected to 0.8..28.2: the frame edge on the TX side runs 0.7-1 mm from the board edge, outside the vertical HDS_YXJ text (one photo pass, medium); right edge = one photo pass x 29.0 converted; y extent unchanged
+U6	B	14.06	41.46	2.75	2.9	0	ic	RT6863, 10 leads (marking 6863D); 10 leads = 5 on each of the two sides facing +-x, none on +-y (several photo passes;); fully exposed, 2-5 mm clear of J3; position kept (one photo pass alone asks -0.5 mm, several photo passes agree with it)
+Q2	B	8.10	40.60	1.8	2.0	0	ic	K2N SOT-23 beside U7 (one photo pass); re-measured 2026-12-06 on rectified B_front_xray: body 1.6 x 1.0 mm long axis along x, 2 leads at smaller y, 1 at larger y; body size fits SOT-323 better than SOT-23 [?]: +-0.6 mm
+U7	B	6.02	41.87	1.8	2.5	0	ic	A80Q QFN-16; body 1.8 x 2.5 mm, long axis y (several photo passes: 1.8 x 2.5-2.6); position kept (one photo pass + 2 mean converts to 6.02, 41.97 = 0.1 mm off)
+MK1	B	6.11	49.87	3.2	3.2	0	mech	round brass capsule, top face ~3.2 mm (3.0-3.5 mm), same size as the H4 ring; position corrected from (6.52, 50.26): several photo passes each put it 0.65-0.7 mm further -x / -y (converted mean, spread 0.45 mm); diameter kept at 3.2 (several photo passes read 3.5-4.0 from angled shots, one photo pass 3.4)
+J3	B	10.64	52.87	7.75	9.0	0	conn	small gold jack (3.5 mm?) body, extends past the bottom edge
+J2	B	20.94	53.69	9.0	8.0	0	conn	USB-C receptacle (shell 9.0 mm)
+J4	B	31.60	50.23	10.0	15.0	0	conn	large jack (4.4 mm?) body, extends past the bottom edge
+U10	B	24.38	45.32	2.75	1.5	0	ic	mBJ3H SOT-23-6
+U11	F	4.30	5.30	3.2	2.8	0	ic	705628 / 70562B / 70562A, 8 gull-wing (4 + 4); converted mean of one photo pass (4.40, 5.72;, scaled on H1) and one photo pass (2.43, 4.57; grid, partly hidden by the corner, low): spread 1.1 mm; re-measured 2026-12-06 directly on rectified A_front (body x 3.25-5.17 / y 3.9-6.7, right leads to 5.8; left leads hidden in shadow): +-0.3 mm
+U12	F	3.97	8.96	1.85	3.1	90	ic	S2ZQ SOT-23-5, long axis vertical, BELOW U11 (+y), not above (several photo passes); mean of 2, spread 0.45 mm
+Q4	F	23.45	11.89	0.9	0.8	0	ic	4J (upper of the pair), SC-70 class (several photo passes); mean of 3, spread 0.6 mm; size from the one photo pass grid
+Q6	F	23.39	14.58	0.9	0.8	0	ic	4J (lower of the pair), 2.7 mm below Q4 (several photo passes); mean of 3, spread 0.5 mm
+Q7	F	34.19	35.06	0.9	0.8	0	ic	third 4J, right edge by U14 (one photo pass only, +-1 mm)
+Q5	F	32.81	24.72	0.8	0.8	0	ic	3T (several photo passes); mean of 3, spread 0.2 mm
+Q8	F	32.36	32.31	0.8	0.8	0	ic	second 3T, right edge (one photo pass only, +-1 mm)
+U13	F	23.72	19.34	1.2	1.6	0	ic	06T2, 6 leads (3 + 3) (several photo passes); mean of 2, spread 0.35 mm; size from the one photo pass grid
+L1	F	21.07	19.27	2.2	1.5	0	ic	moulded inductor beside U13 (several photo passes); mean of 2, spread 0.7 mm
+U14	F	38.08	31.50	2.45	2.6	180	ic	DP1 / 165 leadless, marking upside down, pin-1 dot front top-right (one photo pass); mean of several photo passes (spread 0.05 mm); size 2.4 x 2.4 (photo pass) / 2.5 x 2.8 (photo pass)
+L2	F	39.65	28.69	1.8	1.2	0	ic	moulded block above U14, inductor candidate (several photo passes give the same grid value)
+L3	F	35.86	32.30	1.2	2.0	0	ic	moulded block left of U14, inductor candidate (several photo passes)
+H7	F	38.89	26.97	0.9	0.9	0	area	small plated hole above U14 (not a mounting hole; stitching / ground?) (one photo pass grid)
+H8	F	39.21	34.28	0.9	0.9	0	area	small plated hole below U14 (one photo pass grid)
+TP5	F	27.42	1.33	0.8	0.8	0	pad	G, plated through-hole test via (several photo passes); mean of several photo passes (spread 0.05 mm); one photo pass (self-rated low) puts it at (29.27, 3.33)
+TP6	F	28.35	1.86	0.8	0.8	0	pad	5V, plated through-hole test via; mean of several photo passes (spread 0.15 mm); one photo pass (low) (29.79, 2.54)
+TP7	F	33.00	8.02	0.8	0.8	0	pad	P, solid round gold pad (one photo pass); mean of several photo passes (spread 0.3 mm); one photo pass (low) (31.81, 9.59)
+TP8	F	34.23	7.10	0.8	0.8	0	pad	M, solid round gold pad; mean of several photo passes (spread 0.4 mm); one photo pass (low) (34.06, 7.54)
+TP9	F	31.00	19.84	0.8	0.8	0	pad	SCL, round gold pad in a row above U19 (several photo passes); mean of 3, spread 0.2 mm
+TP10	F	33.19	20.06	0.8	0.8	0	pad	SDA (several photo passes); mean of 3, spread 0.2 mm
+TP11	F	34.99	20.07	0.8	0.8	0	pad	VDD (several photo passes); mean of 3, spread 0.3 mm
+TP14	B	38.84	4.46	0.75	0.75	0	pad	round gold pad, no silk, no hole, next to H2 (several photo passes); mean of 3, spread 0.5 mm; fiducial or test pad [?]; checked 2026-12-06: rectified A_front and B_front_xray both show a round gold pad here, 0.7 mm apart (within the side-B fit error): one pad on each side at the same spot (TP15 on side A), possibly joined through the board [?]
+TP15	F	39.74	4.38	0.8	0.8	0	pad	unlabelled round pad near H2 on side A (one photo pass only); same spot as TP14 on side B: one feature on both sides is not excluded [?]; checked 2026-12-06: same spot as TP14 within 0.7 mm (see TP14); kept as a separate pad because each side has its own copper
+H6	F	12.45	48.73	0.8	0.8	0	area	dark round hole, thin ring, no part, between the SW3 and SW4 rows; under J3's body on side B: J3 locating-peg hole [?] (one photo pass only)
+R1	F	40.08	39.17	1.3	2.0	90	ic	0 ohm jumper (marking 0) by SW6; one photo pass (40.49, 39.01; 0603) and one photo pass (39.53, 41.49; ~0805): mean, spread 1.3 mm; re-measured 2026-12-06 on rectified A_front: one part, white-framed body with marking 0 read on the flat photo, long axis along y (~0805): +-0.3 mm; supersedes the batch mean
+R2	F	2.86	27.78	1.6	0.8	0	ic	second 0 ohm jumper (0603) by U5's top-left corner near U21 (one photo pass only; position marked [?] by the reader)
+R4	F	6.39	47.08	1.0	0.5	0	ic	0402 next to SW3, key-ladder chain (one photo pass; grid +-0.5)
+R5	F	10.09	46.77	1.0	0.5	0	ic	0402, key-ladder chain between SW4 and SW3 (one photo pass)
+R6	F	11.70	46.41	0.5	1.0	0	ic	vertical 0402 sharing a silk box with D18 (one photo pass); resistor or capacitor not read (one photo pass calls the 0402 beside an 88 near SW2 a cap)
+R7	F	6.40	50.58	1.0	0.5	0	ic	0402 pair above SW7, left (one photo pass)
+R8	F	8.40	50.63	1.0	0.5	0	ic	0402 pair above SW7, right (one photo pass)
+R9	F	20.02	50.11	0.5	1.0	0	ic	vertical 0402 between SW8 and SW9 (one photo pass)
+R10	F	22.71	50.18	0.5	1.0	0	ic	vertical 0402 between SW8 and SW9 (one photo pass)
+R11	F	22.06	52.46	1.0	0.5	0	ic	horizontal 0402 between SW8 and SW9 (one photo pass)
+D18	F	12.50	46.53	1.2	0.8	0	ic	88 SOD-523 by SW4, on the SW4 ladder node (one photo pass); one photo pass's 88 'right of SW2 next to a 0402 cap' may be this part; checked 2026-12-06 on rectified A_front: no 88 within 5 mm right of SW2, so one photo pass's '88 right of SW2 next to a 0402 cap' is this part (it shares a silk box with a 0402 cap)
+D19	F	26.52	47.22	1.2	0.8	0	ic	88 SOD-523, upper of the pair by the J4 left ovals / SW9 (several photo passes); mean, spread 0.06 mm
+D20	F	26.49	49.22	1.2	0.8	0	ic	88 SOD-523, lower of the pair (several photo passes); mean, spread 0.07 mm
+D21	F	31.35	40.69	1.2	0.8	0	ic	88 SOD-523 between the J4 top ovals (one photo pass only)
+AREA2	F	36.44	48.59	2.1	6.1	0	area	passive block / 2 x 6 array of 0201-0402 parts between the J4 right-column legs and the edge; two J4 legs run into it (one photo pass ARRAY-A, one photo pass NEW-A-5; spread 0.04 mm)
+AREA4	F	27.09	28.88	3.25	10.1	0	area	column of ~8 SOD-523 places right of U4 (88 parts, each with a small cap; one photo pass: 3-4 marked 88, 1 unmarked, 1 light cap); U4's right pins fan into it (several photo passes)
+NP3	F	14.06	11.75	1.2	0.8	0	area	unpopulated 2-pad passive footprint in a silk box between U2b and U1's top (one photo pass only; position low)
+D3	B	21.54	2.53	2.6	1.4	0	ic	SL SOD-123, long axis along x, on the top edge under the coax, between Q1 and U15 (one photo pass, +-1.5 mm; several photo passes see it in the same row)
+R3	B	21.04	3.37	1.6	0.8	0	ic	0 ohm jumper (black 0603, marking 0), horizontal, between U15 and Q1, with a 0603 cap just -x of it (one photo pass, +-1 mm; several photo passes confirm the part)
+U22	B	21.05	45.71	1.2	1.2	0	ic	small 6-pad part between U10 and the 88 pair at J2, ringed by vias; mean of several photo passes (spread 0.75 mm); several photo passes see a body, one photo pass reads an EMPTY footprint (bare centre)
+D10	B	6.64	46.55	1.2	0.8	0	ic	88 directly -y of MK1, against its solder-tab side (one photo pass only; several photo passes see it, no position); an unnamed part (7.70, 46.88, marking not read) may be the same part; checked 2026-12-06 on rectified B_front_xray: the only 2-pad part between U7 / Q2 and MK1, body x 6.1-7.5 / y 46.1-46.7, so one photo pass's NEW-B-8 is this part (one part, not two)
+D11	B	9.54	45.20	1.2	0.7	0	ic	88 at J3's housing corner / over J3's two tabs (several photo passes); mean, spread 0.1 mm
+D12	B	16.38	47.16	0.9	2.0	90	ic	dark 2-pad part under J3's upper tab, marking 88 (one photo pass) or unclear 88 / R0 (one photo pass); mean, spread 0.2 mm
+D13	B	19.93	48.06	0.8	1.6	90	ic	88 beside the USB-C pad row, bottom pad towards the pads (several photo passes); mean of several photo passes, spread 0.3 mm
+D14	B	21.45	48.09	0.8	1.6	90	ic	88 beside the USB-C pad row (several photo passes); mean of several photo passes, spread 0.3 mm
+D15	B	23.57	49.25	1.2	0.8	0	ic	88 at the outer USB-C pads, under an 0805 cap (several photo passes); mean of several photo passes, spread 0.35 mm
+D16	B	33.30	9.42	1.2	0.8	0	ic	88 by U17 / Y4 (one photo pass only; one photo pass sees it in)
+D17	B	4.43	46.51	1.2	0.8	0	ic	88 at the MK1 end of the 4-part row AREA3 (one photo pass only; several photo passes agree an 88 is in the row; one photo pass reads that part as unmarked black)
+AREA3	B	2.99	46.70	3.6	1.2	0	area	4-part row by MK1 / H4 (88 or black part, cap, resistors; order differs between several photo passes); the edge bundle fans into its top pads (one photo pass), vias below it; mean of 3, spread 0.3 mm
+NP1	B	33.07	4.72	2.0	2.0	0	area	unpopulated: 2 x 2 group of empty 2-pad footprints next to Y4 (one photo pass; +-1.5 mm)
+NP2	B	33.13	2.86	2.5	1.0	0	area	unpopulated: two empty shunt footprints either side of the series 0402 at the coax centre pad (pi match, shunts unfitted) (one photo pass; +-1.5 mm)
+NP4	B	5.31	5.54	0.9	1.0	0	pad	unpopulated / unwired square pad beyond the NTC silk, nearer the corner than the white-wire pad (4th battery pad?) (several photo passes); mean of 3, spread 0.8 mm
+STRIP2	B	41.38	21.86	1.0	3.5	0	area	exposed gold edge strip on side B at the wheel edge, y ~19.5 to the J5 shell, side-B counterpart of STRIP1 [?] (several photo passes); mean, spread 0.5 mm
+MP1	B	40.64	9.27	1.6	0.8	0	pad	slotted plated pad by the encoder frame, upper right (one photo pass only; one photo pass counts 4 such pads); frame lug of SW1 [?], no surface trace (one photo pass)
+MP2	B	36.85	9.40	1.6	0.8	0	pad	slotted plated pad by the encoder frame, upper left (one photo pass only)
+MP3	B	40.09	19.25	1.3	0.8	0	pad	slotted / tinned pad below the encoder, right (several photo passes); mean, spread 0.2 mm
+MP4	B	36.15	19.32	1.3	0.8	0	pad	slotted / tinned pad below the encoder, left (several photo passes); mean, spread 0.2 mm
+AREA5	B	3.50	17.30	1.5	3.5	0	area	group of ~6 short via-to-via traces under the silk text, behind J1 (one photo pass; position rough: one photo pass gives x 1.3-2.5 directly, the converter 3.5)

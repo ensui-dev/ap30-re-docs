@@ -1,0 +1,108 @@
+# AP30 board parts for the KiCad schematic (a generator script). One row per symbol.
+# pinmode: ball = real LFBGA121 ball numbers (datasheet V1.8) · physical = real package pin numbers; names from the datasheet, or "?" if unknown
+#          · functional = pin NAMES from the part's role, pin numbers are placeholders (?a, ?b, ...) until a datasheet / measurement fixes them
+# pins: num:name[:type] separated by ";" (functional rows: names only). type = KiCad electrical pin type (input, output,
+#       bidirectional, power_in, passive, ...), only where a datasheet gives it; default passive
+# ref	sheet	value	status	marking	evidence	pinmode	pins
+U1	soc	RKNanoD-G	identified	Rockchip / RKNANOD-G	[AP30 photo] [AP30]	ball	A1:GPIO2_6/POWERHOLD;A2:GPIO2_5/PLAYON;A3:GPIO2_4/PWM0;A4:GPIO2_15;A5:GPIO2_1;A6:GPIO2_8;A7:GPIO0_14;B1:GPIO2_3;B2:RESET;B3:GPIO2_14;B4:GPIO2_2;B5:GPIO2_0;B6:GPIO0_11;B7:GPIO0_13;C3:GPIO2_7;C5:GPIO2_9;C6:GPIO0_12;J1:GPIO1_4/I2S1A_SDI;G11:GPIO0_1/EMMC_CLK;D1:XIN24M;E2:XOUT24M;H6:ADC0;H5:ADC1;K4:VBUS;L2:USB_DP;L1:USB_DM;K8:MIC1P;L7:MIC1N;K9:MIC2P;L8:MIC2N;J7:MICBIAS_L;J6:MICBIAS_R;C1:I2C1C_SCL;C2:I2C1C_SDA;D5:I2C0A_SCL;E5:I2C0A_SDA;D2:UART1A_TX;D3:UART1A_RX;G1:I2S1A_CLK;J3:I2S1A_LRCK;H1:I2S1A_SCLK;J2:I2S1A_SDO;A11:LCD_D0;A10:LCD_D1;B11:LCD_D2;C11:LCD_D3;A9:LCD_D4;B10:LCD_D5;C9:LCD_D6;A8:LCD_D7;B8:LCD_CSN;B9:LCD_WRN;C8:LCD_RS;F4:SDMMC_CLK;E4:SDMMC_CMD;G3:SDMMC_D0;F2:SDMMC_D1;F3:SDMMC_D2;G2:SDMMC_D3
+Y1	soc	24.000 MHz	identified	24.000 MHZ	[AP30 photo]	physical	1:XIN?;2:?;3:XOUT?;4:?
+U2	soc	TM3F04GUAI SD NAND 4 Gbit (Titan Micro)?	candidate	TM3F4GUAI	[AP30 photo]; [WEB] marking lookup 2026-12-06: Titan Micro TM3FxxxUXX datasheet V1.5 (TM3F04GUAI = 4 Gbit SD NAND, LGA-8 6 x 8 mm; marking drops the 0 [?]); 512 MB fits the 476 MiB measured backup [measured, 2026-11-17]	physical	1:DAT2:bidirectional;2:DAT3:bidirectional;3:CLK:input;4:GND:power_in;5:CMD:bidirectional;6:DAT0:bidirectional;7:DAT1:bidirectional;8:VCC:power_in
+U4	audio	CS43198	identified	CIRRUS / CS43198	[AP30 photo] [AP30]; pinout and QFN-40 land [WEB] Cirrus CS43198 datasheet DS1156F2, pin 1 top-left as marked [AP30 photo]	physical	1:SCL:input;39:SDA:bidirectional;30:ADR:input;28:RESET:input;27:INT:output;37:XTI/MCLK:input;36:XTO:output;33:CLKOUT:output;34:SCLK1:bidirectional;38:LRCK1:bidirectional;2:SDIN1:input;40:DSDA/SDIN2:input;29:DSDB/LRCK2:bidirectional;32:DSDCLK/SCLK2:bidirectional;22:HP_DETECT:input;3:TSO:output;31:VL:power_in;4:VD:power_in;7:VA:power_in;25:VCP:power_in;26:VP:power_in;14:AOUTA:output;16:AOUTB:output;13:REFA:input;17:REFB:input;5:FILT+:passive;6:FILT-:passive;9:-VA:passive;10:FLYP_VA:passive;11:FLYN_VA:passive;24:FLYP_VCP:passive;23:FLYC_VCP:passive;20:FLYN_VCP:passive;21:VCP_FILT+:passive;18:VCP_FILT-:passive;8:GNDA:power_in;35:GNDD:power_in;12:GNDCP:power_in;15:GNDCP:power_in;19:GNDCP:power_in;41:EP:power_in
+Y2	audio	24.576 MHz	identified	24.576 MHZ	[AP30 photo]	physical	1:?;2:?;3:?;4:?
+U9	audio	unknown	unknown	4576	[AP30 photo]	physical	1:?;2:?;3:?;4:?;5:?;6:?;7:?;8:?;9:?;10:?;11:?;12:?;13:?;14:?;15:?;16:?
+U6	audio	RT6863	identified	6863D	[AP30 photo] [spec]	functional	INL;INR;OUTL;OUTR;EN;MUTE?
+U7	audio	WSP6580Q? audio switch	candidate	A80Q / QAMc	[AP30 photo] [WEB] [?]	physical	1:?;2:?;3:?;4:?;5:?;6:?;7:?;8:?;9:?;10:?;11:?;12:?;13:?;14:?;15:?;16:?
+J3	audio	jack, small gold barrel (3.5 mm?)	identified	mark Y	[AP30 photo] [?]	functional	TIP_L;RING_R;SLEEVE;DET
+J4	audio	jack, larger barrel (4.4 mm?)	identified	mark B	[AP30 photo] [?]	functional	L+;L-;R+;R-;GND
+MK1	audio	electret microphone (mono, ALC5686 input)	identified	brass top, 3 holes	[AP30 photo]; [measured, 2026-12-06] USB DAC mode capture follows taps / voice at the capsule (+45-50 dB), mono; [measured] nothing on the RKNanoD MIC balls	physical	1:?;2:?
+U5	usb	ALC5686	identified	ALC5686	[AP30 photo] [measured]	functional	USB_DP;USB_DM;XI;XO;MIC_IN?;I2S_OUT?
+Y3	usb	24.000 MHz	identified	24.000 MHZ	[AP30 photo]	physical	1:?;2:?;3:?;4:?
+U8	usb	USB 2.0 DPDT switch, SGM7227YUWQ10G? (marking 7227)	candidate	7227	[AP30 photo] 10 pads (2 per short side, 3 per long side) [rectified]; [WEB] marking lookup 2026-12-06: SG Micro SGM7227 UTQFN-1.8x1.4-10L is marked 7227; pin numbers = 7227 family QFN-10 (Union UM7227 Rev01 datasheet, SGM7227 snippet agrees): /OE=1 off, S=0 HSD1, S=1 HSD2; pad positions on this package not confirmed (no land pattern)	physical	1:D+:bidirectional;2:D-:bidirectional;3:GND:power_in;4:HSD1-:bidirectional;5:HSD1+:bidirectional;6:HSD2-:bidirectional;7:HSD2+:bidirectional;8:/OE:input;9:VCC:power_in;10:S:input
+U10	usb	unknown (ESD / switch?)	unknown	mBJ3H	[AP30 photo]	physical	1:?;2:?;3:?;4:?;5:?;6:?
+J2	usb	USB-C receptacle	identified	16-pin SMD	[AP30 photo]	functional	VBUS;DP;DM;CC1;CC2;GND
+U17	bt	JieLi BT SoC (AC6956C4?)	candidate	JL / FP00115-56C4	[AP30 photo] [WEB] [AP30]	functional	EN;UART_RX;UART_TX;RF;XI;XO
+Y4	bt	24.000 MHz	identified	24.000 MHZ	[AP30 photo]	physical	1:?;2:?;3:?;4:?
+ANT1	bt	coax + FPC antenna	identified	B_1597-2.4G_A1	[AP30 photo]	physical	1:RF
+J1	io	display FPC 22-pin	identified	silk 1, 22	[AP30 photo]	functional	LCD_D0;LCD_D1;LCD_D2;LCD_D3;LCD_D4;LCD_D5;LCD_D6;LCD_D7;CS;WR;RS;RST;BL
+J5	io	microSD slot	identified	-	[AP30 photo]	functional	CLK;CMD;D0;D1;D2;D3;CD
+SW1	io	ALPS encoder (+ push?)	identified	frame 6M1	[AP30 photo] [AP30]	functional	A;B;COM;PUSH?
+RN1	io	key resistor ladder (resistors not identified; logical block)	candidate	-	[AP30] firmware code ladder; [EVK] 51k pull-up	functional	ADC;T1;T2;T3;T4;T5;T6;T7;T8
+SW2	io	tact switch (ladder key)	identified	-	[AP30 photo] [AP30]	functional	A;B
+SW3	io	tact switch (ladder key)	identified	-	[AP30 photo] [AP30]	functional	A;B
+SW4	io	tact switch (ladder key)	identified	-	[AP30 photo] [AP30]	functional	A;B
+SW5	io	tact switch (ladder key)	identified	-	[AP30 photo] [AP30]	functional	A;B
+SW6	io	tact switch (ladder key)	identified	-	[AP30 photo] [AP30]	functional	A;B
+SW7	io	tact switch (ladder key)	identified	-	[AP30 photo] [AP30]	functional	A;B
+SW8	io	tact switch (ladder key)	identified	-	[AP30 photo] [AP30]	functional	A;B
+SW9	io	tact switch (ladder key)	identified	-	[AP30 photo] [AP30]	functional	A;B
+U3	io	AT85163S RTC	identified	AnalogTek / AT85163S	[AP30 photo] [AP30]; [WEB] marking lookup 2026-12-06: no AT85163S datasheet found; pin names follow the PCF85163 / PCF8563 family (AT8563 copy: S = MSOP-8, pin 8 VDD) [?]	physical	1:OSCI?;2:OSCO?;3:INT?;4:VSS?;5:SDA?;6:SCL?;7:CLKOUT?;8:VDD?
+Y5	io	32.768 kHz?	candidate	AQQT	[AP30 photo] [?]	physical	1:?;2:?
+U19	io	unknown 8-lead	unknown	(unmarked)	[AP30 photo]	physical	1:?;2:?;3:?;4:?;5:?;6:?;7:?;8:?
+U21	io	inductor? (moulded, 2 terminals; ref kept)	candidate	(none)	[AP30 photo] several photo passes: metal terminations on two opposite edges [?]	physical	1:?;2:?
+D1	usb	B5819W? Schottky (SL, left)	candidate	SL	[AP30 photo]; [WEB] marking lookup 2026-12-06: SL on SOD-123 = MCC B5819W / Diodes 1N5819HW (40 V 1 A Schottky); band = cathode	physical	1:K?;2:A?
+D2	usb	B5819W? Schottky (SL, right)	candidate	SL	[AP30 photo]; [WEB] marking lookup 2026-12-06: SL on SOD-123 = MCC B5819W / Diodes 1N5819HW (40 V 1 A Schottky); band = cathode	physical	1:K?;2:A?
+TP1	io	test pad CLK	identified	CLK	[AP30 photo]	physical	1:CLK
+TP2	io	test pad G	identified	G	[AP30 photo]	physical	1:G
+TP3	io	test pad G	identified	G	[AP30 photo]	physical	1:G
+TP4	io	test pad TX	identified	TX	[AP30 photo]	physical	1:TX
+TP7	io	test pad P	identified	P	[AP30 photo]	physical	1:P
+TP8	io	test pad M	identified	M	[AP30 photo]	physical	1:M
+TP9	io	test pad SCL	identified	SCL	[AP30 photo]	physical	1:SCL
+TP10	io	test pad SDA	identified	SDA	[AP30 photo]	physical	1:SDA
+TP11	io	test pad VDD	identified	VDD	[AP30 photo]	physical	1:VDD
+J6	power	battery pads	identified	BAT+ BAT- NTC	[AP30 photo]	functional	BAT+;BAT-;NTC
+U20	power	battery protection (unreadable)	unknown	under kapton	[AP30 photo]	physical	1:?
+Q1	power	AO3415? P-MOSFET	candidate	AFCP	[AP30 photo] [?]; [WEB] marking lookup 2026-12-06: AF = AO3415 device code (Alpha & Omega; Kexin second source marked AF9T); pinout = standard AOS SOT-23 [?]	physical	1:G?;2:S?;3:D?
+U11	power	Li-ion charger, SC70562B-class? (Southchip)	candidate	705628 / 70562B / 70562A (last glyph unsure)	[AP30 photo] several photo passes; [WEB] marking lookup 2026-12-06: Southchip SC70562x 800 mA linear charger (B = 4.35 V float); the datasheet lists only DFN2x2-8, but the AP30 part has gull-wing leads (TSOT-23-8 class, 4 leads per side) [AP30 photo, rectified]: package / pinout not confirmed; sits right behind the battery pads J6 (side B) [?]	physical	1:?;2:?;3:?;4:?;5:?;6:?;7:?;8:?
+U12	power	unknown SOT-23-5	unknown	S2ZQ	[AP30 photo] several photo passes	physical	1:?;2:?;3:?;4:?;5:?
+U13	power	buck? SOT-23-6	unknown	06T2	[AP30 photo] several photo passes [?]	physical	1:?;2:?;3:?;4:?;5:?;6:?
+U14	power	DC-DC / charger?	unknown	DP1 / 165	[AP30 photo] several photo passes: 6 pads per long side [?]	physical	1:?;2:?;3:?;4:?;5:?;6:?;7:?;8:?;9:?;10:?;11:?;12:?
+U15	power	LDO? SOT-23-5	unknown	D00HAV (or DOOHAV: O / 0 unclear)	[AP30 photo] [?]	physical	1:?;2:?;3:?;4:?;5:?
+U16	power	LDO? SOT-23-5	unknown	D00HAV (or DOOHAV: O / 0 unclear)	[AP30 photo] [?]	physical	1:?;2:?;3:?;4:?;5:?
+TP5	power	test pad G	identified	G	[AP30 photo]	physical	1:G
+TP6	power	test pad 5V	identified	5V	[AP30 photo]	physical	1:5V
+TP12	usb	round copper pad by U5 (unlabelled)	identified	-	[AP30 photo]	physical	1:?
+TP13	usb	round copper pad by U5 (unlabelled)	identified	-	[AP30 photo]	physical	1:?
+U18	power	unknown DFN	unknown	L2AOU	[AP30 photo]	physical	1:?;2:?;3:?;4:?;5:?;6:?
+Q2	audio	MMST3904? NPN (K2N, beside U7)	candidate	K2N	[AP30 photo]; body 1.6 x 1.0 mm = SOT-323 class [rectified]; [WEB] marking lookup 2026-12-06: K2N on SOT-323 = Diodes MMST3904 (NPN); standard pinout 1 B, 2 E, 3 C [?]	physical	1:B?;2:E?;3:C?
+Q3	power	MMST3904? NPN (K2N, below U18)	candidate	K2N	[AP30 photo]; [WEB] marking lookup 2026-12-06: K2N on SOT-323 = Diodes MMST3904 (NPN), see Q2 [?]	physical	1:B?;2:E?;3:C?
+H1	power	mounting hole, plated ring	identified	ring	[AP30 photo]	physical	1:RING
+H2	power	mounting hole, plated ring	identified	ring	[AP30 photo]	physical	1:RING
+H3	power	mounting hole, plated ring	identified	ring	[AP30 photo]	physical	1:RING
+H4	power	mounting hole, plated ring	identified	ring	[AP30 photo]	physical	1:RING
+H5	power	mounting hole, plated ring	identified	ring	[AP30 photo]	physical	1:RING
+Q4	power	4J small transistor? (SC-70 class)	unknown	4J	[AP30 photo] several photo passes	physical	1:?;2:?;3:?
+Q6	power	4J small transistor? (SC-70 class)	unknown	4J	[AP30 photo] several photo passes	physical	1:?;2:?;3:?
+Q7	power	4J small transistor? (SC-70 class)	unknown	4J	[AP30 photo] one photo pass	physical	1:?;2:?;3:?
+Q5	power	3T small transistor? (SOT-23 / SC-70 class)	unknown	3T	[AP30 photo] several photo passes	physical	1:?;2:?;3:?
+Q8	power	3T small transistor? (SOT-23 / SC-70 class)	unknown	3T	[AP30 photo] one photo pass	physical	1:?;2:?;3:?
+L1	power	moulded inductor (U13's?)	candidate	(none)	[AP30 photo] several photo passes [?]	physical	1:?;2:?
+L2	power	moulded inductor? (by U14)	candidate	(none)	[AP30 photo] several photo passes [?]	physical	1:?;2:?
+L3	power	moulded inductor? (by U14)	candidate	(none)	[AP30 photo] several photo passes [?]	physical	1:?;2:?
+TP14	io	round gold pad by H2 (side B, no silk)	identified	-	[AP30 photo] several photo passes	physical	1:?
+TP15	io	round pad by H2 (side A, no silk)	identified	-	[AP30 photo] one photo pass	physical	1:?
+R1	io	0 ohm jumper (by SW6)	identified	0	[AP30 photo] several photo passes	physical	1:?;2:?
+R2	usb	0 ohm jumper (by U5 / U21)	identified	0	[AP30 photo] one photo pass (position [?])	physical	1:?;2:?
+R3	power	0 ohm jumper (between U15 and Q1)	identified	0	[AP30 photo] several photo passes	physical	1:?;2:?
+R4	io	0402 passive, key-ladder chain by SW3	candidate	-	[AP30 photo] one photo pass [?]	physical	1:?;2:?
+R5	io	0402 passive, key-ladder chain SW4-SW3	candidate	-	[AP30 photo] one photo pass [?]	physical	1:?;2:?
+R6	io	0402 passive by D18 (R or C?)	candidate	-	[AP30 photo] one photo pass [?]	physical	1:?;2:?
+R7	io	0402 passive above SW7	candidate	-	[AP30 photo] one photo pass [?]	physical	1:?;2:?
+R8	io	0402 passive above SW7	candidate	-	[AP30 photo] one photo pass [?]	physical	1:?;2:?
+R9	io	0402 passive between SW8 and SW9	candidate	-	[AP30 photo] one photo pass [?]	physical	1:?;2:?
+R10	io	0402 passive between SW8 and SW9	candidate	-	[AP30 photo] one photo pass [?]	physical	1:?;2:?
+R11	io	0402 passive between SW8 and SW9	candidate	-	[AP30 photo] one photo pass [?]	physical	1:?;2:?
+D3	power	B5819W? Schottky (SL, top edge, B)	candidate	SL	[AP30 photo] several photo passes; [WEB] marking lookup 2026-12-06: SL on SOD-123 = MCC B5819W / Diodes 1N5819HW	physical	1:K?;2:A?
+U22	usb	small 6-pad part by J2 (populated? see notes)	unknown	(not read)	[AP30 photo] several photo passes: one photo pass reads an empty footprint	physical	1:?;2:?;3:?;4:?;5:?;6:?
+D10	audio	88 TVS? (by MK1)	candidate	88	[AP30 photo] one photo pass (seen in several photo passes) [?]	physical	1:K?;2:A?
+D11	audio	88 TVS? (by J3 tabs)	candidate	88	[AP30 photo] several photo passes [?]	physical	1:K?;2:A?
+D12	audio	88 TVS? (under J3 upper tab; marking 88 or R0)	candidate	88 (or R0)	[AP30 photo] several photo passes [?]	physical	1:K?;2:A?
+D13	usb	88 TVS? (USB-C pad row)	candidate	88	[AP30 photo] several photo passes [?]	physical	1:K?;2:A?
+D14	usb	88 TVS? (USB-C pad row)	candidate	88	[AP30 photo] several photo passes [?]	physical	1:K?;2:A?
+D15	usb	88 TVS? (outer USB-C pads)	candidate	88	[AP30 photo] several photo passes [?]	physical	1:K?;2:A?
+D16	bt	88 TVS? (by U17 / Y4)	candidate	88	[AP30 photo] several photo passes [?]	physical	1:K?;2:A?
+D17	audio	88 TVS? (4-part row by MK1)	candidate	88	[AP30 photo] one photo pass (one photo pass: unmarked) [?]	physical	1:K?;2:A?
+D18	io	88 TVS? (SW4 ladder node)	candidate	88	[AP30 photo] one photo pass [?]	physical	1:K?;2:A?
+D19	audio	88 TVS? (by J4 left ovals)	candidate	88	[AP30 photo] several photo passes [?]	physical	1:K?;2:A?
+D20	audio	88 TVS? (by J4 left ovals)	candidate	88	[AP30 photo] several photo passes [?]	physical	1:K?;2:A?
+D21	audio	88 TVS? (between J4 top ovals)	candidate	88	[AP30 photo] one photo pass [?]	physical	1:K?;2:A?

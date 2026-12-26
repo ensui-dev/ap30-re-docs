@@ -1,0 +1,79 @@
+(footprint "U14"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U14"
+		(at 0 -1.9 0)
+		(layer "F.Fab")
+		(uuid "14e1a87d-6216-5605-aee7-35efe60c9907")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "DC-DC / charger?"
+		(at 0 1.9 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8919adfa-5959-59a5-9bb8-a0030052589c")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aac43114-5b61-532b-9240-041c9ba67af2")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "DP1 / 165 leadless, marking upside down, pin-1 dot front top-right (one photo pass); mean of several photo passes (spread 0.05 mm); size 2.4 x 2.4 (photo pass) / 2.5 x 2.8 (photo pass)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f7fcb93-15b6-53ed-9a09-e7619f511c84")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "218acb2b-4580-56f9-a28c-3ca0882dea20")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.225 -1.3)
+		(end 1.225 1.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6f59c4d7-fbb6-5b59-8666-0b66c445c2ca")
+	)
+	(embedded_fonts no)
+)

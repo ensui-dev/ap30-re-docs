@@ -1,0 +1,79 @@
+(footprint "STRIP2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "STRIP2"
+		(at 0 -2.35 0)
+		(layer "F.Fab")
+		(uuid "e148c728-ef21-5f05-bede-79b115bbf409")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "exposed gold edge strip on side B at the"
+		(at 0 2.35 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f46cb164-303f-5d43-8f10-1e50e4731e48")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8f0746cd-ac20-58e9-a02d-b280a6a439c5")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "exposed gold edge strip on side B at the wheel edge, y ~19.5 to the J5 shell, side-B counterpart of STRIP1 [?] (several photo passes); mean, spread 0.5 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7edf7f14-a7e8-5108-819a-d8458d1d2db4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f085bbd5-12ff-5522-8421-0188ccd417b4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.5 -1.75)
+		(end 0.5 1.75)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8949db91-375e-5da6-b3d0-24a89a0b8e01")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,79 @@
+(footprint "R4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R4"
+		(at 0 -0.85 0)
+		(layer "F.Fab")
+		(uuid "3fc0339d-86b0-5659-a81b-47d88033d051")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "0402 passive, key-ladder chain by SW3"
+		(at 0 0.85 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "458f1360-e3f7-55ff-ab2b-74e0d9a88bda")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0ac417f4-0134-55c2-9d45-ae860903dd05")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "0402 next to SW3, key-ladder chain (one photo pass; grid +-0.5)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54c9d660-9dc4-5a15-bd91-5470d9769de3")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "71e28146-c80e-5bb4-8c7c-1758b3212fb0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.5 -0.25)
+		(end 0.5 0.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "48cffc5f-32db-5f59-bd24-0160bbf835cf")
+	)
+	(embedded_fonts no)
+)

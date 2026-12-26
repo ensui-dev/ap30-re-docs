@@ -1,0 +1,79 @@
+(footprint "U6"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U6"
+		(at 0 -2.05 0)
+		(layer "F.Fab")
+		(uuid "89667f60-7915-58d2-a233-36351143fcf7")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "RT6863"
+		(at 0 2.05 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0c21e350-3054-58a4-80cd-bd6488bc13ef")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa534422-8c0b-5d48-b3a7-9492f7a921c8")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "RT6863, 10 leads (marking 6863D); 10 leads = 5 on each of the two sides facing +-x, none on +-y (several photo passes;); fully exposed, 2-5 mm clear of J3; position kept (one photo pass alone asks -0.5 mm, several photo passes agree with it)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15590755-2d07-5f54-974b-8d2c349c7060")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a52ec33-c08b-51f7-a2e9-9ec410d8b275")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.375 -1.45)
+		(end 1.375 1.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5c96ebab-4a92-5803-a977-fdccd13afe0b")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,74 @@
+(footprint "TP14"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "TP14"
+		(at 0 -0.975 0)
+		(layer "F.Fab")
+		(uuid "ff2b59ee-f4da-58d4-ba8a-838e6a512e53")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "round gold pad by H2 (side B, no silk)"
+		(at 0 0.975 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "00ba182e-2d74-587c-8d7a-3249b94114c4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e65f3051-9bd6-5ab2-92c8-d011000ff01f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "round gold pad, no silk, no hole, next to H2 (several photo passes); mean of 3, spread 0.5 mm; fiducial or test pad [?]; checked 2026-12-06: rectified A_front and B_front_xray both show a round gold pad here, 0.7 mm apart (within the side-B fit error): one pad on each side at the same spot (TP15 on side A), possibly joined through the board [?]"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c8e786a0-e66a-56e1-bbf2-919964251e12")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd3413c6-faaa-5f6e-844b-e9c3e966e054")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.75 0.75)
+		(layers "F.Cu" "F.Mask")
+		(uuid "2f09ecec-d0a7-5fae-bbd5-d48382da42c3")
+	)
+	(embedded_fonts no)
+)

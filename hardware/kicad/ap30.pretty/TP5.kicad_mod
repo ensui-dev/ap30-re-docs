@@ -1,0 +1,74 @@
+(footprint "TP5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "TP5"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "5abd47ca-dddd-5e14-9b9e-74b6a24e8361")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "test pad G"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "be1a0c2d-7139-56a7-a8ec-6129eef090c1")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cdca9ce4-1222-5162-b751-7a4e28ca885f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "G, plated through-hole test via (several photo passes); mean of several photo passes (spread 0.05 mm); one photo pass (self-rated low) puts it at (29.27, 3.33)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4c1d1a54-d432-5f96-a8ff-8b681ed8d5be")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7424a558-6f8f-5c05-8bd2-dbde3c068c53")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "4195a2e1-0808-555c-a574-2ee0bfcbcd34")
+	)
+	(embedded_fonts no)
+)

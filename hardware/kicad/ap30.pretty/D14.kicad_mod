@@ -1,0 +1,79 @@
+(footprint "D14"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "D14"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "460ae85f-cc7b-5419-bc0c-80a6443340e6")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "88 TVS? (USB-C pad row)"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2708cf0c-4232-5390-b650-fe5b0f098855")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "797c2507-f63f-5ef7-b17d-fa75f8265bf8")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "88 beside the USB-C pad row (several photo passes); mean of several photo passes, spread 0.3 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "561d696b-3c9b-52d2-b4d4-2f6cdbcb0ead")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9852b697-77c0-56a5-ac70-ab4444cf5915")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.8 -0.4)
+		(end 0.8 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "22b4092e-5e95-5bff-b22f-c40b9bd83ecb")
+	)
+	(embedded_fonts no)
+)

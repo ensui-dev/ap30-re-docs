@@ -1,0 +1,79 @@
+(footprint "U2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U2"
+		(at 0 -4.4 0)
+		(layer "F.Fab")
+		(uuid "c73aaa0e-80eb-54e3-958d-ff08bec01d8d")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TM3F04GUAI SD NAND 4 Gbit (Titan Micro)?"
+		(at 0 4.4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "29f6b44f-55f6-5777-bf48-6e5c6e4f2e9f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "70b1b64e-3858-5850-b55b-e6413222f340")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "storage LGA-8 (long axis vertical)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "befd17fb-deec-54ee-8cb1-0c3b9e0ef5cc")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5676711b-d930-5122-b941-d7f5f2b69109")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.6 -3.8)
+		(end 2.6 3.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e04a5b62-38ea-52d0-becf-58dc3a7375f6")
+	)
+	(embedded_fonts no)
+)

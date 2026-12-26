@@ -1,0 +1,79 @@
+(footprint "Q2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "Q2"
+		(at 0 -1.6 0)
+		(layer "F.Fab")
+		(uuid "1ff770cc-b1c8-531e-a413-47d06265c66e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "MMST3904? NPN (K2N, beside U7)"
+		(at 0 1.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "356203f2-84f6-5515-a7c5-e6a6042d07b8")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "710299e7-9c15-5c44-85f0-7352bc9b53ea")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "K2N SOT-23 beside U7 (one photo pass); re-measured 2026-12-06 on rectified B_front_xray: body 1.6 x 1.0 mm long axis along x, 2 leads at smaller y, 1 at larger y; body size fits SOT-323 better than SOT-23 [?]: +-0.6 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5449c4b-f914-5330-aacc-c661f9c0c6a4")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e0ea1694-a2c9-523d-94a0-daea79a4f396")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.9 -1)
+		(end 0.9 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8a854379-ee51-5829-857c-d3b6affdae3b")
+	)
+	(embedded_fonts no)
+)

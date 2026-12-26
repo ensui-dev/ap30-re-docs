@@ -1,0 +1,79 @@
+(footprint "U22"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "U22"
+		(at 0 -1.2 0)
+		(layer "F.Fab")
+		(uuid "d9cb52bd-bbd6-53a4-b9b6-aaf8ef046b67")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "small 6-pad part by J2 (populated? see notes)"
+		(at 0 1.2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d5ef591-cc55-56b4-b3be-1fced0598758")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b8ac9ee-e8c3-5499-8747-8c745d13786b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "small 6-pad part between U10 and the 88 pair at J2, ringed by vias; mean of several photo passes (spread 0.75 mm); several photo passes see a body, one photo pass reads an EMPTY footprint (bare centre)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "66372940-55e5-5bb9-9f73-64e558a001cf")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f138cc5-e0ef-5c16-b934-5d28ed39607e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.6 -0.6)
+		(end 0.6 0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3d1e7325-360e-54fb-a3ec-ea4836971985")
+	)
+	(embedded_fonts no)
+)

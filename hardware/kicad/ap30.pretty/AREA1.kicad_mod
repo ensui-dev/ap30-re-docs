@@ -1,0 +1,79 @@
+(footprint "AREA1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "AREA1"
+		(at 0 -16.725 0)
+		(layer "F.Fab")
+		(uuid "5ddfe3fc-bd5a-5f13-b5ed-73562ed44c05")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "side B silk outline (traces only, no par"
+		(at 0 16.725 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "420cb858-d951-5cd6-9958-cf85f9ee30ef")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b7a52ea0-f054-56e1-a6e9-d53daf9c9d02")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "side B silk outline (traces only, no parts); x extent corrected to 0.8..28.2: the frame edge on the TX side runs 0.7-1 mm from the board edge, outside the vertical HDS_YXJ text (one photo pass, medium); right edge = one photo pass x 29.0 converted; y extent unchanged"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5bd57f3d-5ba1-5dee-b74c-e0a1ca5b8a2e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4ce7e75e-ff55-5ab2-9bc7-cf234acc0cba")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -13.7 -16.125)
+		(end 13.7 16.125)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "80de58ea-738e-50d0-964a-e34b74d497e9")
+	)
+	(embedded_fonts no)
+)

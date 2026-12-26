@@ -1,0 +1,79 @@
+(footprint "NP3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "NP3"
+		(at 0 -1 0)
+		(layer "F.Fab")
+		(uuid "6ebf4372-23f4-5576-a140-7273d16ace5b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "unpopulated 2-pad passive footprint in a"
+		(at 0 1 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "55b2f137-224a-5d42-8f7e-cff4b9caf7be")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98c3204b-977b-5823-9670-87f98e67dda0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "unpopulated 2-pad passive footprint in a silk box between U2b and U1's top (one photo pass only; position low)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5220a8c-38e0-51b1-bc77-67b956f89706")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b869d6d7-8599-5b45-ba0b-9e25df4386a5")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.6 -0.4)
+		(end 0.6 0.4)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cdc31e1d-befd-5ef0-a113-711a78748749")
+	)
+	(embedded_fonts no)
+)

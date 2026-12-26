@@ -1,0 +1,92 @@
+# AP30 board nets: the single source of truth for the KiCad schematic (a generator script).
+# class: confirmed = the connection is proven by firmware behaviour or a measurement (the far pin NUMBER may still be a
+#        placeholder, see parts.tsv pinmode) · inferred = at least one endpoint is a guess; such nets MUST be named INF_*
+#        (KiCad net class "Inferred", dashed magenta) · single = only one end is known (a label on that pin)
+# endpoints: REF.PIN separated by ";" (PIN = ball / pin number, or the pin name for functional symbols)
+# net	class	endpoints	evidence	notes
+DAC_SCL	confirmed	U1.C1;U4.SCL	[AP30] firmware code; [measured] DAC answers
+DAC_SDA	confirmed	U1.C2;U4.SDA	[AP30]; [measured]
+RTC_SCL	confirmed	U1.D5;U3.6	[AP30] firmware code, I2C0A 0xA2	U3 pin number from the PCF85163 pinout [?]
+RTC_SDA	confirmed	U1.E5;U3.5	[AP30]	U3 pin number from the PCF85163 pinout [?]
+ENC_A	confirmed	U1.B5;SW1.A	[AP30] firmware code
+ENC_B	confirmed	U1.C5;SW1.B	[AP30] firmware code
+KEY_ADC	confirmed	U1.H5;RN1.ADC	[AP30] firmware code (SARADC ch1); [EVK] 51k pull-up ladder
+BT_EN	confirmed	U1.C3;U17.EN	[AP30] GPIO2_7 high = BT power / enable (BT Music overlay)	U17 pin unknown
+BT_UART_TX	confirmed	U1.D2;U17.UART_RX	[AP30] firmware code
+BT_UART_RX	confirmed	U1.D3;U17.UART_TX	[AP30]
+LCD_RST	confirmed	U1.A4;J1.RST	[AP30] overlay 4 panel reset	J1 pin unknown
+LCD_D0	confirmed	U1.A11;J1.LCD_D0	[AP30] VOP i8080 8-bit; [EVK] pin set	J1 pins unknown
+LCD_D1	confirmed	U1.A10;J1.LCD_D1	[AP30]; [EVK]
+LCD_D2	confirmed	U1.B11;J1.LCD_D2	[AP30]; [EVK]
+LCD_D3	confirmed	U1.C11;J1.LCD_D3	[AP30]; [EVK]
+LCD_D4	confirmed	U1.A9;J1.LCD_D4	[AP30]; [EVK]
+LCD_D5	confirmed	U1.B10;J1.LCD_D5	[AP30]; [EVK]
+LCD_D6	confirmed	U1.C9;J1.LCD_D6	[AP30]; [EVK]
+LCD_D7	confirmed	U1.A8;J1.LCD_D7	[AP30]; [EVK]
+LCD_CS	confirmed	U1.B8;J1.CS	[AP30]; [EVK]
+LCD_WR	confirmed	U1.B9;J1.WR	[AP30]; [EVK]
+LCD_RS	confirmed	U1.C8;J1.RS	[AP30]; [EVK]
+SD_CLK	confirmed	U1.F4;J5.CLK	[AP30] SDMMC; [EVK]
+SD_CMD	confirmed	U1.E4;J5.CMD	[AP30]; [EVK]
+SD_D0	confirmed	U1.G3;J5.D0	[AP30]; [EVK]
+SD_D1	confirmed	U1.F2;J5.D1	[AP30]; [EVK]
+SD_D2	confirmed	U1.F3;J5.D2	[AP30]; [EVK]
+SD_D3	confirmed	U1.G2;J5.D3	[AP30]; [EVK]
+SD_DET	confirmed	U1.B6;J5.CD	[AP30] firmware code, active low
+INF_BL_PWM	inferred	U1.A3;J1.BL	[AP30] PWM0 15 kHz backlight; a driver stage between SoC and panel is not excluded [?]
+INF_I2S1_MCLK	inferred	U1.G1;U4.XTI/MCLK	[AP30] firmware code; [measured] sound plays	may pass through U8 (USB-DAC hand-over) [?]; Y2 24.576 MHz may be the DAC's MCLK instead [?]
+INF_I2S1_LRCK	inferred	U1.J3;U4.LRCK1	[AP30]; [measured]	may pass through U8 [?]
+INF_I2S1_SCLK	inferred	U1.H1;U4.SCLK1	[AP30]; [measured]	may pass through U8 [?]
+INF_I2S1_SDO	inferred	U1.J2;U4.SDIN1	[AP30]; [measured]	may pass through U8 [?]
+INF_DAC_RST	inferred	U1.B4;U4.RESET	[measured] GPIO2_2 = DAC supply or reset	may drive a regulator enable instead [?]
+INF_AMP_EN	inferred	U1.J1;U6.EN	[measured] GPIO1_4 low silences the output	target pin unknown [?]
+INF_MUTE	inferred	U1.A5;U6.MUTE?	[measured] GPIO2_1 high = mute	the mute may act on a separate stage [?]
+SRC_SEL	single	U1.C6	[measured, MUNIX test image] GPIO0_12 0 -> 1 during playback silences the RKNanoD / CS43198 headphone output	an audio-path select, not the USB data switch (a USB 2.0 switch cannot mute the headphones); likely drives U7 (audio switch candidate) or an amp enable [?]; was drawn on U8.S until 2026-12-06
+INF_HP_DET_3V5	inferred	U1.B7;J3.DET	[measured] GPIO0_13 = 3.5 mm detect	J3 = 3.5 mm by barrel size [?]
+INF_DAC_OUT_A	inferred	U4.AOUTA;U6.INL	[spec] DAC -> amp
+INF_DAC_OUT_B	inferred	U4.AOUTB;U6.INR	[spec]
+INF_HP_L	inferred	U6.OUTL;J3.TIP_L;J4.L+	[measured] both jacks live at once	4.4 mm wiring (balanced or parallel) unknown [?]
+INF_HP_R	inferred	U6.OUTR;J3.RING_R;J4.R+	[measured]
+INF_EMMC_CLK	inferred	U1.G11;U2.CLK;TP1.1	[AP30] storage on the eMMC controller; TP1 = CLK pad by position [?]	photo review: TP1 is a plated via-in-pad (several photo passes); several photo passes see no surface trace, several photo passes see a short trace to vias at ~(14.5-16.3, 5.8-7.5) old frame; it sits beside a 10-12-trace bus running towards U2 (side A) [?]: TP1 <-> U2 / U1 G11 continuity unmeasured
+INF_XIN24M	inferred	U1.D1;Y1.1	[AP30 photo] only crystal by the SoC
+INF_XOUT24M	inferred	U1.E2;Y1.3	[AP30 photo]
+INF_VBAT_SENSE	inferred	U1.H6;J6.BAT+;Q1.3	[AP30] firmware code ADC0 x2; [EVK] 200k/200k divider; [AP30 photo] several photo passes: 2 traces / a diagonal trace from the BAT+ pad to Q1's single-lead side (pin 3), medium	divider not drawn; Q1.3: SOT-23 single lead = package pin 3 (fact); the copper from BAT+ to it is a photo reading (several photo passes medium; one photo pass sees no copper on top, low): continuity BAT+ <-> Q1 pin 3 unmeasured [?]. The net is the battery-plus node, not only the ADC sense
+INF_VBUS	inferred	U1.K4;J2.VBUS;TP6.1	[AP30] VBUS boot; TP6 `5V` pad [?]
+INF_USB_DP	inferred	J2.DP;U8.D+	[AP30] firmware code switches the USB path [?]; U8 common port to the USB-C [?]	common D+ of the 7227 to the connector [?]
+INF_USB_DM	inferred	J2.DM;U8.D-	[AP30] [?]	common D- [?]
+INF_USB_DP_SOC	inferred	U1.L2;U8.HSD2+	[AP30] firmware code switches the USB path [?]	SoC on HSD2 follows from GPIO0_14 = 1 = RKNanoD [AP30] and 7227 S = 1 -> HSD2 [WEB], if GPIO0_14 drives S [?]
+INF_USB_DM_SOC	inferred	U1.L1;U8.HSD2-	[AP30] [?]	see INF_USB_DP_SOC
+INF_USB_DP_RTK	inferred	U5.USB_DP;U8.HSD1+	[device dmesg] 0bda:4a35 enumerates in USB DAC mode [?]	which 7227 leg (HSD1 / HSD2) goes to the Realtek is not known [?]
+INF_USB_DM_RTK	inferred	U5.USB_DM;U8.HSD1-	[device dmesg] [?]	see INF_USB_DP_RTK
+MIC	confirmed	MK1.1;U5.MIC_IN?	[measured, 2026-12-06] the Realtek USB-audio capture records the capsule (taps / voice +45-50 dB, mono); [measured] no signal on the RKNanoD MIC balls	confirmed at signal level: MK1 -> U5. The U5 pin (MIC_IN? placeholder, no ALC5686 datasheet), the MK1 terminal, the mic bias and the D10 / `88` network on the route are untraced. Was INF_MIC (photo reading 2026-11-30)
+INF_RTK_XI	inferred	U5.XI;Y3.1	[AP30 photo]
+INF_RTK_XO	inferred	U5.XO;Y3.3	[AP30 photo]
+INF_BT_XI	inferred	U17.XI;Y4.1	[AP30 photo]
+INF_BT_XO	inferred	U17.XO;Y4.3	[AP30 photo]
+INF_BT_RF	inferred	U17.RF;ANT1.1	[AP30 photo] coax pigtail	photo review (one photo pass): coax centre pad -> series 0402 -> U17 pin row, with two unfitted shunt footprints (NP2, pi match) and 2 more next to Y4 (NP1); the series 0402 is not drawn
+INF_RTC_X1	inferred	U3.1;Y5.1	[AP30 photo] crystal next to U3; [AP30 photo] one photo pass: U3 mounted rotated 180 deg, pin 1 = the lead next to Y5	
+INF_RTC_X2	inferred	U3.2;Y5.2	[AP30 photo]
+INF_PWR_KEY	inferred	U1.A2;SW1.PUSH?	[AP30] GPIO2_5 = power key; [WEB] reviews: push the wheel
+POWERHOLD	single	U1.A1	[AP30] firmware code; [EVK] diode-OR LDO enable	target: power latch (unknown part)
+HP_DET2	single	U1.A6	[AP30] polled with GPIO0_13; [measured] not the 4.4 mm detect
+INF_USB_SEL	inferred	U1.A7;U8.S	[AP30] stock firmware code drive GPIO0_14 as the USB data switch: 1 = USB to the RKNanoD, 0 = Realtek [role ?] (2026-12-06)	GPIO0_14 on the 7227 select pin S is inferred; legs drawn to match its polarity (S = 1 -> HSD2 = SoC, S = 0 -> HSD1 = Realtek); trace or continuity U1.A7 <-> U8 unmeasured [?]
+GPIO2_14	single	U1.B3	[AP30] the player start-up code sets high; [measured] no audible effect
+CHG_FULL	single	U1.B1	[AP30] firmware code, high = full	charger status (U14?) [?]
+SOC_RESET	single	U1.B2	[datasheet]
+TP_TX	single	TP4.1	[AP30 photo] solid pad with a surface trace	debug UART TX candidate [?]; photo review: solid pad, no drill (several photo passes); its trace runs +y as the outermost line of a 6-8-trace bus, followed to y ~23-24 (several photo passes); one photo pass ends it in a via at ~(9.9, 24.0) old frame; one photo pass follows the bus (not the line) to vias near (14.1, 34.0) old frame, opposite TP12 / TP13 / D1 / D2 / U5 on side A [?]. No far endpoint seen
+TP_P	single	TP7.1	[AP30 photo]	encoder phase? [?]
+TP_M	single	TP8.1	[AP30 photo]
+TP_SCL	single	TP9.1	[AP30 photo]
+INF_TP_SDA_U19	inferred	TP10.1;U19.8	[AP30 photo] one photo pass: short trace from the SDA pad's lower-right to U19's upper pin on its +x side (medium-high)	U19.8 = the top pin of U19's +x lead row only if pin 1 is the top-left lead (pin 1 not seen): pin number is a placeholder [?]. Contradicted by one photo pass (no trace seen touching any of the three I2C pads) and one photo pass (wide traces / pour only): continuity TP10 <-> U19 unmeasured
+TP_VDD	single	TP11.1	[AP30 photo]
+GND	confirmed	TP2.1;TP3.1;TP5.1;J6.BAT-	[AP30 photo] G pads; battery minus	G pads = ground by silk [?]
+INF_KEY_T1	inferred	RN1.T1;SW2.A	[AP30] 8 ladder slots; [AP30 photo] 8 switches	which switch sits on which tap is not traced (key codes: the AP30 docs § Keys)
+INF_KEY_T2	inferred	RN1.T2;SW3.A;R4.2	[AP30] 8 ladder slots; [AP30 photo] 8 switches; [AP30 photo] one photo pass: R4 (0402 at SW3) -> SW3 right pads (medium)	which switch sits on which tap is not traced (key codes: the AP30 docs § Keys); the SW3 pad on the chain is taken as SW3.A [?]; R4 pin number is a placeholder; one photo pass also sees the SW4 node run on to R5 then R4 (medium, not drawn: which R5 pad is unclear)
+INF_KEY_T3	inferred	RN1.T3;SW4.A;D18.1;R6.1;R5.1	[AP30] 8 ladder slots; [AP30 photo] 8 switches; [AP30 photo] one photo pass: SW4 left pad -> top pads of D18 (88) and R6 (high), node -> R5 (medium)	which switch sits on which tap is not traced (key codes: the AP30 docs § Keys); photo endpoints: the SW4 pad on the resistor chain is taken as SW4.A (the ladder side) [?]; D18.1 / R6.1 = their top pads (pin numbers are placeholders, D18 polarity not read); bottom pads of D18 / R6 share a silk box, probably a pour / via (low)
+INF_KEY_T4	inferred	RN1.T4;SW5.A	[AP30] 8 ladder slots; [AP30 photo] 8 switches	which switch sits on which tap is not traced (key codes: the AP30 docs § Keys)
+INF_KEY_T5	inferred	RN1.T5;SW6.A	[AP30] 8 ladder slots; [AP30 photo] 8 switches	which switch sits on which tap is not traced (key codes: the AP30 docs § Keys)
+INF_KEY_T6	inferred	RN1.T6;SW7.A	[AP30] 8 ladder slots; [AP30 photo] 8 switches	which switch sits on which tap is not traced (key codes: the AP30 docs § Keys)
+INF_KEY_T7	inferred	RN1.T7;SW8.A	[AP30] 8 ladder slots; [AP30 photo] 8 switches	which switch sits on which tap is not traced (key codes: the AP30 docs § Keys)
+INF_KEY_T8	inferred	RN1.T8;SW9.A	[AP30] 8 ladder slots; [AP30 photo] 8 switches	which switch sits on which tap is not traced (key codes: the AP30 docs § Keys)
+TP12_PAD	single	TP12.1	[AP30 photo] one photo pass (raking light): a pair of traces leaves TP12 / TP13 diagonally towards U8 and joins the traces from U8's two frame-bottom (short-side) leads (medium-high)	one photo pass sees its trace join one of U8's two short-side leads; which 7227 pin that is depends on the unconfirmed pad layout of the 10-pad package (was INF_TP12_U8 on placeholder pins) [?]
+TP13_PAD	single	TP13.1	[AP30 photo] one photo pass (see INF_TP12_U8)	one photo pass sees its trace join one of U8's two short-side leads; which 7227 pin that is depends on the unconfirmed pad layout of the 10-pad package (was INF_TP13_U8 on placeholder pins) [?]

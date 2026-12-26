@@ -1,0 +1,79 @@
+(footprint "AREA5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "AREA5"
+		(at 0 -2.35 0)
+		(layer "F.Fab")
+		(uuid "566d10bf-6d74-50aa-931b-f41f0c02d2fa")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "group of ~6 short via-to-via traces unde"
+		(at 0 2.35 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd063256-5d0b-5da6-b2da-5a81bf1a4b12")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15a12d8c-0593-5372-aa03-2c56397fdd0e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "group of ~6 short via-to-via traces under the silk text, behind J1 (one photo pass; position rough: one photo pass gives x 1.3-2.5 directly, the converter 3.5)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "382c830a-df9c-584f-8472-5fb96fc97594")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Position" "[AP30 photo] rectified: side A +-0.3 mm, side B +-0.6 mm; outline = measured body, not a land pattern"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4daf4912-8cd4-59b0-afdd-2d826a845417")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.75 -1.75)
+		(end 0.75 1.75)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "61632282-6553-5cfa-84c2-a648ead060c5")
+	)
+	(embedded_fonts no)
+)
