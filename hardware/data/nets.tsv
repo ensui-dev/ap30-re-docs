@@ -47,7 +47,7 @@ INF_DAC_OUT_A	inferred	U4.AOUTA;U6.INL	[spec] DAC -> amp
 INF_DAC_OUT_B	inferred	U4.AOUTB;U6.INR	[spec]
 INF_HP_L	inferred	U6.OUTL;J3.TIP_L;J4.L+	[measured] both jacks live at once	4.4 mm wiring (balanced or parallel) unknown [?]
 INF_HP_R	inferred	U6.OUTR;J3.RING_R;J4.R+	[measured]
-INF_EMMC_CLK	inferred	U1.G11;U2.CLK;TP1.1	[AP30] storage on the eMMC controller; TP1 = CLK pad by position [?]	photo review: TP1 is a plated via-in-pad (several photo passes); several photo passes see no surface trace, several photo passes see a short trace to vias at ~(14.5-16.3, 5.8-7.5) old frame; it sits beside a 10-12-trace bus running towards U2 (side A) [?]: TP1 <-> U2 / U1 G11 continuity unmeasured
+INF_EMMC_CLK	inferred	U1.G11;U2.CLK;TP1.1	[AP30] storage on the eMMC controller; TP1 = CLK pad by position [?]	photo reading: TP1 is a plated via-in-pad (several photo passes); several photo passes see no surface trace, several photo passes see a short trace to vias at ~(14.5-16.3, 5.8-7.5) old frame; it sits beside a 10-12-trace bus running towards U2 (side A) [?]: TP1 <-> U2 / U1 G11 continuity unmeasured
 INF_XIN24M	inferred	U1.D1;Y1.1	[AP30 photo] only crystal by the SoC
 INF_XOUT24M	inferred	U1.E2;Y1.3	[AP30 photo]
 INF_VBAT_SENSE	inferred	U1.H6;J6.BAT+;Q1.3	[AP30] firmware code ADC0 x2; [EVK] 200k/200k divider; [AP30 photo] several photo passes: 2 traces / a diagonal trace from the BAT+ pad to Q1's single-lead side (pin 3), medium	divider not drawn; Q1.3: SOT-23 single lead = package pin 3 (fact); the copper from BAT+ to it is a photo reading (several photo passes medium; one photo pass sees no copper on top, low): continuity BAT+ <-> Q1 pin 3 unmeasured [?]. The net is the battery-plus node, not only the ADC sense
@@ -63,7 +63,7 @@ INF_RTK_XI	inferred	U5.XI;Y3.1	[AP30 photo]
 INF_RTK_XO	inferred	U5.XO;Y3.3	[AP30 photo]
 INF_BT_XI	inferred	U17.XI;Y4.1	[AP30 photo]
 INF_BT_XO	inferred	U17.XO;Y4.3	[AP30 photo]
-INF_BT_RF	inferred	U17.RF;ANT1.1	[AP30 photo] coax pigtail	photo review (one photo pass): coax centre pad -> series 0402 -> U17 pin row, with two unfitted shunt footprints (NP2, pi match) and 2 more next to Y4 (NP1); the series 0402 is not drawn
+INF_BT_RF	inferred	U17.RF;ANT1.1	[AP30 photo] coax pigtail	one photo pass: coax centre pad -> series 0402 -> U17 pin row, with two unfitted shunt footprints (NP2, pi match) and 2 more next to Y4 (NP1); the series 0402 is not drawn
 INF_RTC_X1	inferred	U3.1;Y5.1	[AP30 photo] crystal next to U3; [AP30 photo] one photo pass: U3 mounted rotated 180 deg, pin 1 = the lead next to Y5	
 INF_RTC_X2	inferred	U3.2;Y5.2	[AP30 photo]
 INF_PWR_KEY	inferred	U1.A2;SW1.PUSH?	[AP30] GPIO2_5 = power key; [WEB] reviews: push the wheel
@@ -73,7 +73,7 @@ INF_USB_SEL	inferred	U1.A7;U8.S	[AP30] stock firmware code drive GPIO0_14 as the
 GPIO2_14	single	U1.B3	[AP30] the player start-up code sets high; [measured] no audible effect
 CHG_FULL	single	U1.B1	[AP30] firmware code, high = full	charger status (U14?) [?]
 SOC_RESET	single	U1.B2	[datasheet]
-TP_TX	single	TP4.1	[AP30 photo] solid pad with a surface trace	debug UART TX candidate [?]; photo review: solid pad, no drill (several photo passes); its trace runs +y as the outermost line of a 6-8-trace bus, followed to y ~23-24 (several photo passes); one photo pass ends it in a via at ~(9.9, 24.0) old frame; one photo pass follows the bus (not the line) to vias near (14.1, 34.0) old frame, opposite TP12 / TP13 / D1 / D2 / U5 on side A [?]. No far endpoint seen
+TP_TX	single	TP4.1	[AP30 photo] solid pad with a surface trace	debug UART TX candidate [?]; photo reading: solid pad, no drill (several photo passes); its trace runs +y as the outermost line of a 6-8-trace bus, followed to y ~23-24 (several photo passes); one photo pass ends it in a via at ~(9.9, 24.0) old frame; one photo pass follows the bus (not the line) to vias near (14.1, 34.0) old frame, opposite TP12 / TP13 / D1 / D2 / U5 on side A [?]. No far endpoint seen
 TP_P	single	TP7.1	[AP30 photo]	encoder phase? [?]
 TP_M	single	TP8.1	[AP30 photo]
 TP_SCL	single	TP9.1	[AP30 photo]

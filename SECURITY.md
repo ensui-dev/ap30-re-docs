@@ -17,7 +17,8 @@ report instead of a public issue.
 ## What to report publicly
 
 * **A dangerous mistake in a procedure** (a step that could brick a player, a wrong sector range, a missing warning):
-  open an issue and start its title with "Safety:", so it is fixed first. Speed matters more than privacy here, because readers may be following the page right now.
+  open an issue and start its title with "Safety:", so it is fixed first. Speed matters more
+  than privacy here, because readers may be following the page right now.
 * Any other error in the docs: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How to report privately

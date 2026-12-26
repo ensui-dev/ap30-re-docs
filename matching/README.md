@@ -14,7 +14,8 @@ Not code that behaves the same: the same bytes.
   [known bugs](https://ap30.ensui.dev/firmware/known_bugs) came up that way.
 * **It makes new releases quick to read.** Unchanged functions drop out, and only real changes are left.
 
-It is not needed to modify the player, and nothing from it goes into open firmware for the AP30.
+It is not needed to modify the player, and its source is not used in [MUNIX](https://munix.ensui.dev), which is
+written from specifications.
 
 ## Two stages
 
