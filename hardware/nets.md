@@ -81,7 +81,7 @@ At least one end is a guess. In KiCad these names start with `INF_` and are draw
 | BT_RF | U17.RF, ANT1.1 | [AP30 photo] |
 | RTC_X1 | U3.1, Y5.1 | [AP30 photo] |
 | RTC_X2 | U3.2, Y5.2 | [AP30 photo] |
-| PWR_KEY | U1.A2, SW1.PUSH? | [AP30] [WEB] |
+| PWR_KEY | U1.A2, SW1.PUSH? | [AP30] (pressing the wheel drives the line, measured; the path on the board is not traced) |
 | USB_SEL | U1.A7, U8.S | [AP30] |
 | TP_SDA_U19 | TP10.1, U19.8 | [AP30 photo] |
 | KEY_T1 | RN1.T1, SW2.A | [AP30 photo] [AP30] |

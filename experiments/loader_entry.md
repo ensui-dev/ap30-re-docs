@@ -32,7 +32,9 @@ also a normal one. We had mistaken this phase for the loader mode itself.
 ## What is still open
 
 The software way never reached the fast device in our attempts. The loader's code does handle the marker that this
-command leaves [AP30], so it should work. It has not been tried again, since the buttons work.
+command leaves [AP30], so it should work. The command itself has not been tried again, since the
+buttons work. A custom image that left the same marker in December 2026 did not reach the loader mode either, probably
+because it had switched the USB block off before the restart [measured, 2026-12-22].
 
 ## Lessons
 
