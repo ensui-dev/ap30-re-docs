@@ -60,8 +60,8 @@ And two things needed care:
 The factory firmware's 11 games have the first 11 game task numbers of V1.7.8, 14 to 24. The oldest image has one
 module for a game. No Echo Mini release has any, so the games are Hidizs' own addition [AP30 + EM].
 
-V1.8.3 saves your progress. At least three of the hidden games are unchanged there, so those probably do not
-save [inference].
+V1.8.3 saves your progress. The four hidden games are unchanged there, so they probably do not save
+[inference].
 
 ## What is still open
 
