@@ -23,5 +23,7 @@ damaged, the start may succeed and the rest fail.
 ## Practical meaning
 
 * Do not count on the second copy as a safety net.
+* A custom image that states a size below about 14 MiB has no fallback at all: the loader then never finds the second
+  copy [AP30, code; not tested]. See [Boot loader](../firmware/boot_loader.md#a-second-look-what-the-loader-does-to-the-hardware).
 * The updater overwrites both copies anyway.
 * Your own firmware should find out which copy it was started from.

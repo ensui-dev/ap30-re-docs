@@ -6,11 +6,12 @@ What is unknown, and what would settle it. If you can answer one, see [Contribut
 
 | Question | What would answer it |
 |---|---|
-| Where does the two-second slow USB phase at every start come from? | a USB capture of a start, or the serial output of the loader |
+| Where does the two-second slow USB phase at every start come from? By their code, neither the boot ROM nor the loader starts USB there. | a USB capture of a start |
+| Can the player start from a microSD card when its internal loader is damaged? The boot ROM has the code for it. | a test on a player whose loader is already broken |
+| Does a small custom image really lose the fallback to the second copy, as the code says? | the [fallback test](../experiments/fallback_test.md) with an image that states less than 14 MiB |
 | Does the software way into the loader work? | repeat the command and watch for `2207:262d` after the slow phase |
 | How does a player in loader mode behave on battery? | the code predicts it stays on, with a black screen, until the 8-second reset |
 | Which part makes the 8-second reset? | an oscilloscope on the power-hold and reset lines during a long press |
-| Why do the loader's two version numbers differ, 4.15 and 4.16? | a second loader version to compare |
 
 ## Board
 
@@ -18,7 +19,7 @@ What is unknown, and what would settle it. If you can answer one, see [Contribut
 |---|---|
 | Is the 4.4 mm output balanced? | continuity from the jack's contacts to ground: only one may connect |
 | How is the 4.4 mm plug detected? | continuity from its switch contact; no input we tested reacts |
-| Is the `TX` pad the serial output of the main chip? | a 3.3 V serial adapter at 115200 baud during a start |
+| Does the `TX` pad carry the loader's serial output? The loader sends it on the line to the Bluetooth module. | a 3.3 V serial adapter at 115200 baud during a start |
 | What are the parts marked `4576`, `L2AOU`, `mBJ3H`, `S2ZQ` and `06T2`? | a marking table, or their voltages |
 | What does the chip marked `A80Q` switch? | continuity to the jacks and the microphone |
 | How are the keys wired to their one input? | resistance between the switches |

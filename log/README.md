@@ -15,6 +15,7 @@ The main steps by date. All dates are from the project's own records.
 | 2026-11-30 | [Board tracing](../hardware/README.md) from photos: parts, positions, first connections. Storage chip shown to use the SD protocol. The 3.5 mm jack detection found. |
 | 2026-12-06 | Markings looked up. The microphone is shown to belong to the USB-audio chip. |
 | 2026-12-26 | This site starts. |
+| 2026-12-27 | The loader's [hardware side](../firmware/boot_loader.md#a-second-look-what-the-loader-does-to-the-hardware) is read: why a start takes long, and when the fallback fails. The last 64 unread sectors turn out to be empty. The chip's [boot ROM](../firmware/boot_loader.md#before-the-loader-the-boot-rom) is read and studied. The [compiler](../matching/compiler.md#is-it-really-this-build) reproduces a library that Arm built with it. |
 
 Test programs after 2026-11-25 belong to [MUNIX](https://munix.ensui.dev), an open firmware for the AP30. Its
 [milestones](https://munix.ensui.dev/milestones/) describe each test.

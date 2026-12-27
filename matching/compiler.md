@@ -28,11 +28,18 @@ Where a function refused to match, a different compiler was the obvious suspect.
 28, 5.03 build 24, 5.03 build 76, 5.06 update 7 and, for the WMA decoder only, 4.1 build 894. Wherever they differ from
 each other, the firmware agrees with 5.03 build 76.
 
+**A check against Arm itself (2026-12-27).** One of Arm's own public library packages (CMSIS 3.20.4) holds libraries built
+with 5.03 build 76, next to their source. Built again here, all 277 object files came out identical to Arm's, apart from the build folder, date and time
+recorded in them. So the compiler and the way it is run are right. These files use level 3, like the decoders; Arm
+publishes none for level 2, so for the system and the menus this is only indirect proof. The build number does matter: build 24 gives different code for 48 of 261 of
+these files.
+
 About 48 further options were tried as well. Most change nothing, a few change the code, and none of them helped. In the
 cases solved since then, the difference was in the source ([how](technique.md)).
 
 This does not settle everything. Versions 5.04, 5.05 and one update of 5.03 were never tested, nor were about 22 options
-that could change code. For the functions that still resist, another build remains possible [?].
+that could change code. But after the check above, the functions that
+still resist most likely differ in how their source was written, at least in the decoders [inference].
 
 ## Details that matter
 

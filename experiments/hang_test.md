@@ -39,6 +39,7 @@ No program can be responsible for all three. The reset comes from the hardware, 
 ## What it does not show
 
 * The loader itself was intact. If its area is destroyed, this way is gone.
+* The storage chip answered. The loader sets it up before it reads the button [AP30].
 * USB was connected the whole time. The same on battery is untested.
 * One player, one loader version.
 
