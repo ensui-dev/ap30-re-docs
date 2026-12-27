@@ -20,6 +20,7 @@ device, start here.
 | set up Ghidra for a firmware like this one | [Ghidra workflow](method/ghidra_workflow.md) |
 | see how 5237 functions got names in two days | [Naming every function](method/naming_functions.md) |
 | know how the "cannot be recovered" claim was tested | [The hang test](experiments/hang_test.md) |
+| read what was measured on a real player | [Device experiments](experiments/README.md) |
 | look at the board, its parts and connections | [Board tracing](hardware/README.md) |
 | learn how a firmware is rebuilt from C, byte for byte | [Matching rebuild](matching/README.md) |
 | avoid our mistakes | [What we got wrong](method/mistakes.md) |
@@ -55,11 +56,26 @@ firmware/
   second_core.md             the second processor and its decoders
   library_rebuild.md         from "it shows a screen after a crash" to the code that does it
   version_comparison.md      what changed between releases
+  gapless.md                 how V1.8.3 joins two tracks, and the test by ear
+  decoders.md                which decoder is which, who wrote it, and the step back in V1.7.8
+  games.md                   finding 29 games, and four that no menu starts
+  settings_and_favourites.md the settings record, and why favourites vanish
 experiments/
   README.md                  index, rules for tests on the device
   loader_entry.md            finding the way into the loader
   hang_test.md               can a player that does not boot be recovered?
   fallback_test.md           when the second firmware copy is used
+  processor_features.md      core revision and memory protection, read by blinking
+  second_core_start.md       five tries to start the second core
+  access_costs.md            48 against 200 MHz, and what a memory access costs
+  keys_and_wheel.md          raw signals of the keys and the wheel
+  storage_chip.md            SD or eMMC, and how fast
+  audio_lines.md             control lines of DAC and amplifier, jack detection
+  sample_rates.md            six rates against the crystal
+  microphone.md              which chip the capsule belongs to
+  usb_power_arrives.md       Power key, cable, and 4.5 seconds of silence
+  usb_transfer.md            why copying is slow
+  display_scan.md            scan direction, refresh rate, tearing
 hardware/
   README.md                  how the board was traced without desoldering
   parts.md                   every part: marking, status, evidence

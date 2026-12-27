@@ -34,5 +34,7 @@ The [measurement list](../hardware/README.md#what-comes-next) explains how to do
 | Which change fixed the custom EQ in V1.7.8? | a closer comparison of the EQ code in 5.0.0 and V1.7.8 |
 | Do the possible gapless bugs in V1.8.3 occur in practice? | seek inside a track that started without a gap, and watch the time |
 | Why did another project need to format the volume before each install? | an install with a fragmented file |
+| Do favourites still vanish after a card swap in V1.8.3? | mark some on the card, take it out, put it back |
+| Does the official firmware go silent for some seconds when USB power arrives? | plug in a charger while music plays |
 
 More open points are at the end of each page on [ap30.ensui.dev](https://ap30.ensui.dev).
