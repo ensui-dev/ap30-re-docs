@@ -4,18 +4,21 @@ The goal was simple to state: no function without a name. The count for V1.7.8 i
 2026-11-17 and 2026-11-18. That was possible because the firmware repeats itself, and because the repetition can be
 found by machine.
 
-| Phase | Part | Functions |
-|---|---|---|
-| 1 | section 0, always in memory: system, drivers, file system | 819 |
-| 2 | system overlays 1-40: menus, player, USB, update | 635 |
-| 3 | decoder front ends 41-62 | 18 |
-| 3 | second-core modules 70-80: the decoders | 2785 |
-| 4 | games and their screens, 81-112 | 980 |
-| | **total** | **5237** |
+Later sweeps added functions that Ghidra had missed and removed about 40 that were none: data, or the middle of other
+code. On 2026-12-28 the list stands at 5360, again all named.
+
+| Phase | Part | Named by 2026-11-18 | List of 2026-12-28 |
+|---|---|---|---|
+| 1 | section 0, always in memory: system, drivers, file system | 819 | 816 |
+| 2 | system overlays 1-40: menus, player, USB, update | 635 | 630 |
+| 3 | decoder front ends 41-62 | 18 | 18 |
+| 3 | second-core modules 70-80: the decoders | 2785 | 2853 |
+| 4 | games and their screens, 81-112 | 980 | 1043 |
+| | **total** | **5237** | **5360** |
 
 A full name count is not full understanding. It means that each function was looked at and got the best name the
-evidence allowed. Many were corrected later ([mistakes](mistakes.md)), and later sweeps still found a few small functions
-that Ghidra had merged into a neighbour or skipped.
+evidence allowed. Many were corrected later ([mistakes](mistakes.md)). The functions found later are mostly small helpers
+in the games and the decoders that Ghidra had never made into functions.
 
 ## Phase 1: the resident code
 

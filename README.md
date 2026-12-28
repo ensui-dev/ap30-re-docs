@@ -31,7 +31,7 @@ device, start here.
 | Area | State |
 |---|---|
 | Update image format | complete; an image can be unpacked and rebuilt byte for byte |
-| Function naming (V1.7.8) | 5237 of 5237 functions named |
+| Function naming (V1.7.8) | 5360 of 5360 functions named |
 | Boot loader | read from the player and disassembled |
 | Recovery from an image that does not boot | proven on the device, 2026-11-18 |
 | Board | 102 parts listed, 49 of them identified; 31 connections confirmed, 42 inferred |
