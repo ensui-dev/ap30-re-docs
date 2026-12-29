@@ -47,3 +47,8 @@ still resist most likely differ in how their source was written, at least in the
 * **Line numbers.** The same checks pass the line. An added comment can break a match.
 * **File borders.** The compiler shares constants within a file, so functions must be in the right file, in the right
   order.
+* **Places on the stack.** A structure or array whose size is a multiple of 8 starts at an address divisible by 8. Values that no
+  longer fit in the registers then fill the first hole that is large enough. So one wrong size moves everything behind it.
+* **Clearing a structure.** The compiler clears the whole room a structure has on the stack. One of 1366 bytes that needs only 2-byte
+  alignment gets 1368 bytes, and 1368 are cleared. So the machine code doesn't prove the size in the source: this misled us in one
+  function. For structures aligned to 4 bytes it does show the real size.

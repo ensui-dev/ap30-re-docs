@@ -18,6 +18,7 @@ The main steps by date. All dates are from the project's own records.
 | 2026-12-22 | The second core runs at 200 MHz. Sound at 192 kHz [under load](../experiments/second_core_start.md) for 13:47 minutes without a gap. |
 | 2026-12-26 | This site starts. |
 | 2026-12-27 | The loader's [hardware side](../firmware/boot_loader.md#a-second-look-what-the-loader-does-to-the-hardware) is read: why a start takes long, and when the fallback fails. The last 64 unread sectors turn out to be empty. The chip's [boot ROM](../firmware/boot_loader.md#before-the-loader-the-boot-rom) is read and studied. The [compiler](../matching/compiler.md#is-it-really-this-build) reproduces a library that Arm built with it. Neither of two suspected control lines causes the [silence when USB power arrives](../experiments/usb_power_arrives.md). |
+| 2026-12-29 | [Writes to the boot ROM](../experiments/null_writes.md) are ignored, so a suspected crash at switch-off is ruled out. Seven more functions found in the decoders: 5367. The [recovery tool](https://github.com/ensui-dev/ap30-recovery) passes its test on the player and is published. |
 
 Test programs after 2026-11-25 belong to [MUNIX](https://munix.ensui.dev), an open firmware for the AP30. Its
 [milestones](https://munix.ensui.dev/milestones/) describe each test.

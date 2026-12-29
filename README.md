@@ -75,6 +75,7 @@ experiments/
   microphone.md              which chip the capsule belongs to
   usb_power_arrives.md       Power key, cable, and 4.5 seconds of silence
   usb_transfer.md            why copying is slow
+  null_writes.md             what a write through a null pointer does
   display_scan.md            scan direction, refresh rate, tearing
 hardware/
   README.md                  how the board was traced without desoldering

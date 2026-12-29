@@ -37,6 +37,7 @@ the first firmware copy, and what was there before was put back. All results are
 | 2026-11-30, 12-06 | [Are the sample rates right?](sample_rates.md) | yes, except 176.4 kHz: 0.68 % fast |
 | 2026-12-06 | [Whose microphone is it?](microphone.md) | the USB-audio chip's |
 | 2026-12-21, 12-22 | [Why copying over USB is slow](usb_transfer.md) | room for one packet; about 4 MB/s |
+| 2026-12-29 | [Does a write through a null pointer crash it?](null_writes.md) | no, the chip ignores it |
 
 ## Rules for tests on the device
 
