@@ -10,7 +10,7 @@ State of 2026-12-26, for V1.7.8. Work continues, so the figures will move.
 **Hard** means: tried with every known method, still not identical. A source file is hard if all that is left in it is
 hard.
 
-The total is higher than the 5360 [named functions](../method/naming_functions.md) (list of 2026-12-28). The compiled
+The total is higher than the 5367 [named functions](../method/naming_functions.md) (list of 2026-12-29). The compiled
 source shows about 700 functions that Ghidra had merged into a neighbour or never made into a function, most of them only
 a few instructions long. In the other direction, 139 of Ghidra's functions are not compared yet.
 

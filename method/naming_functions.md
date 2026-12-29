@@ -5,16 +5,16 @@ The goal was simple to state: no function without a name. The count for V1.7.8 i
 found by machine.
 
 Later sweeps added functions that Ghidra had missed and removed about 40 that were none: data, or the middle of other
-code. On 2026-12-28 the list stands at 5360, again all named.
+code. On 2026-12-29 the list stands at 5367, again all named.
 
-| Phase | Part | Named by 2026-11-18 | List of 2026-12-28 |
+| Phase | Part | Named by 2026-11-18 | List of 2026-12-29 |
 |---|---|---|---|
 | 1 | section 0, always in memory: system, drivers, file system | 819 | 816 |
 | 2 | system overlays 1-40: menus, player, USB, update | 635 | 630 |
 | 3 | decoder front ends 41-62 | 18 | 18 |
-| 3 | second-core modules 70-80: the decoders | 2785 | 2853 |
+| 3 | second-core modules 70-80: the decoders | 2785 | 2860 |
 | 4 | games and their screens, 81-112 | 980 | 1043 |
-| | **total** | **5237** | **5360** |
+| | **total** | **5237** | **5367** |
 
 A full name count is not full understanding. It means that each function was looked at and got the best name the
 evidence allowed. Many were corrected later ([mistakes](mistakes.md)). The functions found later are mostly small helpers
