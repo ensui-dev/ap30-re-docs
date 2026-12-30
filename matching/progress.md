@@ -1,6 +1,6 @@
 # Progress
 
-State of 2026-12-29, for V1.7.8. Work continues, so the figures will move.
+State of 2026-12-29, for V1.7.8. The work is paused since 2026-12-30, so the figures stay as they are for now.
 
 | | Matching | Hard | Open | Total |
 |---|---|---|---|---|
@@ -43,3 +43,8 @@ enough to keep a section off the list.
 | C library | 6 |
 
 Decoders have long calculations and more values than registers. System code is nearly complete.
+
+## Outlook
+
+This is an estimate, not a measurement: about **98 to 98.5 %** of the functions look reachable with the free edition of the compiler
+used so far. The rest needs a breakthrough or a different compiler setup.

@@ -39,7 +39,7 @@ instructions: once the processor had gone on for six, but with a slow division b
   a mistake, and the patch proposed with the report is correct and harmless.
 * The emulator, [ap30emu](https://ap30emu.ensui.dev), now ignores such writes too.
 * For anybody who writes firmware for this chip: a null pointer goes unnoticed. The processor's own debug block can watch for
-  it, though. The stock firmware never switches that on.
+  it, though. The stock firmware never switches that on; [MUNIX](https://munix.ensui.dev/docs/milestones/t32) does.
 
 ## What is still open
 
@@ -47,5 +47,6 @@ instructions: once the processor had gone on for six, but with a slow division b
 * The addresses between the measured ones, and everything from 0x10000 up to the next known memory.
 
 Results on the reference site: [Stray accesses](https://ap30.ensui.dev/hardware/soc_rknanod#stray-accesses),
-[The debug watch](https://ap30.ensui.dev/hardware/soc_rknanod#the-debug-watch-dwt). Record of the first test:
-[munix](https://github.com/ensui-dev/munix/blob/main/tests/results/2026-12-29-t31-ap30.toml).
+[The debug watch](https://ap30.ensui.dev/hardware/soc_rknanod#the-debug-watch-dwt). Records:
+[writes to the ROM](https://github.com/ensui-dev/munix/blob/main/tests/results/2026-12-29-t31-ap30.toml),
+[behind the ROM, and the debug watch](https://github.com/ensui-dev/munix/blob/main/tests/results/2026-12-29-t32-ap30.toml).
