@@ -52,3 +52,7 @@ still resist most likely differ in how their source was written, at least in the
 * **Clearing a structure.** The compiler clears the whole room a structure has on the stack. One of 1366 bytes that needs only 2-byte
   alignment gets 1368 bytes, and 1368 are cleared. So the machine code doesn't prove the size in the source: this misled us in one
   function. For structures aligned to 4 bytes it does show the real size.
+* **Packed or not.** A structure whose members all sit at their natural places has the same layout with and without `packed`. The
+  compiler still addresses a packed one differently: in an array of pairs, the plain form works out the element's address for each
+  write, and the packed one keeps a single address. We had guessed `packed` in one place, and two earlier tricks in the source only
+  made up for it. With the plain type and without the tricks, 15 instructions of that function differed instead of 26.
