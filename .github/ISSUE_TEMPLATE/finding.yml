@@ -1,0 +1,36 @@
+name: Finding or measurement
+description: Something new about how the AP30 works, or an answer to one of the open questions.
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What you found
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How you found it
+      description: Tools, steps and conditions, so that somebody else can repeat it.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Firmware version
+      description: Settings → About on the player. Write "not from a player" if it doesn't apply.
+    validations:
+      required: true
+  - type: textarea
+    id: refute
+    attributes:
+      label: What would show that it's wrong (optional)
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you send it
+      options:
+        - label: No firmware files, vendor code, serial numbers, names or other personal data.
+          required: true
+        - label: I agree that it may be added to the site under the licences in LICENSE.
+          required: true
