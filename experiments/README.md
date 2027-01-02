@@ -31,7 +31,7 @@ the first firmware copy, and what was there before was put back. All results are
 | 2026-11-25 to 12-26 | [What a memory access costs](access_costs.md) | 200 MHz is about three times as fast as 48 |
 | 2026-11-25 to 12-26 | [How the display draws](display_scan.md) | 59.95 Hz, from right to left |
 | 2026-11-29, 12-21 | [Keys and wheel](keys_and_wheel.md) | the lowest steady value is the key; 12 clicks a turn |
-| 2026-11-29, 12-27 | [When you plug in the cable](usb_power_arrives.md) | 4.5 s of silence, cause unknown |
+| 2026-11-29, 12-27, 2027-01-02 | [When you plug in the cable](usb_power_arrives.md) | 4.5 s of silence, in the official firmware too; cause unknown |
 | 2026-11-29, 11-30 | [What the audio lines do](audio_lines.md) | four of five known; no 4.4 mm detection found |
 | 2026-11-30, 12-21 | [What kind of chip is the storage?](storage_chip.md) | SD 2.0, not eMMC |
 | 2026-11-30, 12-06 | [Are the sample rates right?](sample_rates.md) | yes, except 176.4 kHz: 0.68 % fast |
