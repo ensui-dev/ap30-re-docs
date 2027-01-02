@@ -936,7 +936,7 @@
 				)
 			)
 		)
-		(property "Description" "JieLi BT SoC (AC6956C4?) (JL / FP00115-56C4)"
+		(property "Description" "JieLi BT SoC (AC6956C4?) (JL / …-56C4)"
 			(at 81.28 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -969,7 +969,7 @@
 				)
 			)
 		)
-		(property "Marking" "JL / FP00115-56C4"
+		(property "Marking" "JL / …-56C4"
 			(at 81.28 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)

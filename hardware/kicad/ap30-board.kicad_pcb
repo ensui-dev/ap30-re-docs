@@ -13200,7 +13200,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "JieLi BT SoC (AC6956C4?) (JL / FP00115-56C4)"
+		(property "Description" "JieLi BT SoC (AC6956C4?) (JL / …-56C4)"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -13239,7 +13239,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Marking" "JL / FP00115-56C4"
+		(property "Marking" "JL / …-56C4"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)

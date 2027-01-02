@@ -59,7 +59,7 @@ row and the pins. A question mark in the description means a candidate, not a fa
 
 | Ref | Part | Marking | Side | Status | Evidence |
 |---|---|---|---|---|---|
-| U17 | JieLi BT SoC (AC6956C4?) | JL / FP00115-56C4 | battery | candidate | [AP30 photo] [AP30] [WEB] |
+| U17 | JieLi BT SoC (AC6956C4?) | JL / …-56C4 | battery | candidate | [AP30 photo] [AP30] [WEB] |
 | Y4 | 24.000 MHz | 24.000 MHZ | battery | identified | [AP30 photo] |
 | ANT1 | coax + FPC antenna | B_1597-2.4G_A1 | – | identified | [AP30 photo] |
 | D16 | 88 TVS? (by U17 / Y4) | 88 | battery | candidate | [AP30 photo] [?] |

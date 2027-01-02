@@ -20,7 +20,7 @@ Y3	usb	24.000 MHz	identified	24.000 MHZ	[AP30 photo]	physical	1:?;2:?;3:?;4:?
 U8	usb	USB 2.0 DPDT switch, SGM7227YUWQ10G? (marking 7227)	candidate	7227	[AP30 photo] 10 pads (2 per short side, 3 per long side) [rectified]; [WEB] marking lookup 2026-12-06: SG Micro SGM7227 UTQFN-1.8x1.4-10L is marked 7227; pin numbers = 7227 family QFN-10 (Union UM7227 Rev01 datasheet, SGM7227 snippet agrees): /OE=1 off, S=0 HSD1, S=1 HSD2; pad positions on this package not confirmed (no land pattern)	physical	1:D+:bidirectional;2:D-:bidirectional;3:GND:power_in;4:HSD1-:bidirectional;5:HSD1+:bidirectional;6:HSD2-:bidirectional;7:HSD2+:bidirectional;8:/OE:input;9:VCC:power_in;10:S:input
 U10	usb	unknown (ESD / switch?)	unknown	mBJ3H	[AP30 photo]	physical	1:?;2:?;3:?;4:?;5:?;6:?
 J2	usb	USB-C receptacle	identified	16-pin SMD	[AP30 photo]	functional	VBUS;DP;DM;CC1;CC2;GND
-U17	bt	JieLi BT SoC (AC6956C4?)	candidate	JL / FP00115-56C4	[AP30 photo] [WEB] [AP30]	functional	EN;UART_RX;UART_TX;RF;XI;XO
+U17	bt	JieLi BT SoC (AC6956C4?)	candidate	JL / …-56C4	[AP30 photo] [WEB] [AP30]	functional	EN;UART_RX;UART_TX;RF;XI;XO
 Y4	bt	24.000 MHz	identified	24.000 MHZ	[AP30 photo]	physical	1:?;2:?;3:?;4:?
 ANT1	bt	coax + FPC antenna	identified	B_1597-2.4G_A1	[AP30 photo]	physical	1:RF
 J1	io	display FPC 22-pin	identified	silk 1, 22	[AP30 photo]	functional	LCD_D0;LCD_D1;LCD_D2;LCD_D3;LCD_D4;LCD_D5;LCD_D6;LCD_D7;CS;WR;RS;RST;BL
