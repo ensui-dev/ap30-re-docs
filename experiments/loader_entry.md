@@ -47,14 +47,24 @@ reading test logs now need no button [measured, 2027-01-02, one player].
 
 **What it doesn't change:** this way needs a firmware that still runs. For a player that doesn't start, D-pad Right and Power stay the way in.
 
-## What is still open
+## The command in the official firmware
 
-**Why does the command fail with the official firmware?** We tried it again three times with V1.8.3, connected as a USB disk [measured, 2027-01-02, one player, one Linux
+We tried it again three times with V1.8.3, connected as a USB disk [measured, 2027-01-02, one player, one Linux
 laptop]. Each time the firmware accepted the command, the screen went black and the disk disappeared, but `2207:262d` never came: not within 60 s in the first try,
 nor within about 30 s in the other two. Pulling the cable and plugging it in again didn't help, neither at once nor after a minute. Holding Power for about 8 s started the player normally.
 
-It looks like what our own firmware did before the corrections, but nothing shows that the cause is the same. By its code, the official firmware puts the USB settings
-back and stops the watchdog's clock before it restarts [AP30, code]. So with the official firmware, the buttons are the way in.
+The likely reason was found in the code of V1.7.8 the same day. When the firmware shuts USB down, it puts the chip's USB transceiver to sleep. Before this restart it doesn't wake it
+again; it does so only on another path, which leads to the chip's built-in start program [AP30, code]. The setting survives the restart [measured with our own firmware], and the loader doesn't seem to
+change it [inference]. So the loader probably runs, but nobody can see it over USB. It's a relative of our own first fault, not the same one.
+
+An earlier version of this page said that the official firmware puts its USB settings back before the restart. That was wrong.
+
+**With the official firmware, the buttons are the way in.**
+
+## What is still open
+
+* The code was read in V1.7.8 and the tries were made with V1.8.3. Whether both do the same here has not been checked.
+* That the loader leaves the transceiver asleep is a conclusion, not a measurement.
 
 ## Lessons
 
