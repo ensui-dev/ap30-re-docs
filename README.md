@@ -103,7 +103,7 @@ log/
 ## Related projects
 
 [AP30 docs](https://ap30.ensui.dev) (reference) · [MUNIX](https://munix.ensui.dev) (an open kernel for the AP30's chip) ·
-[namix](https://namix.ensui.dev) (a music player made with it) ·
+[namix](https://namix.ensui.dev) (a music player made with it, no version to install yet) ·
 [AP30EMU](https://ap30emu.ensui.dev) (an emulator) ·
 [community projects](https://ap30.ensui.dev/related/community_projects), Aerogel included.
 
