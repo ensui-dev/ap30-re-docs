@@ -14,3 +14,6 @@
 @media (max-width: 640px) {
   .vp-doc .mermaid-diagram.rendered svg { min-width: 560px; }
 }
+
+/* no "leads away" arrow on full addresses of this site itself (config.mts gives them target="_self") */
+.vp-doc a[target='_self'][href*='://']::after { content: none !important; }
