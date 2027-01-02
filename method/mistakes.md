@@ -7,6 +7,7 @@ Every confirmed mistake is logged with its cause. These are the ones with a less
 | We said | In fact | How it came out |
 |---|---|---|
 | "The laptop's USB port cannot talk to the loader." | We had only ever seen the short full-speed phase that *every* boot shows. The real loader mode connects without trouble. | The button combination gave a clean connection on the same port; a second laptop showed the same short phase. |
+| "Our image can't reach the loader because it switched USB off." | One register held the manual's reset value instead of the chip's own, and that kept USB dead. | USB was switched on again before the restart, and it still failed. Then the registers were read after a power-on and compared. |
 | "The long-press reset takes about 10 seconds." | About 8. The first figure came from starting and stopping a stopwatch by hand. | Repeated with a countdown timer. |
 | "The internal storage is a Samsung eMMC." | It is an SD NAND, by its marking from Titan Micro. The name came from the loader's answer. | The opened board showed the chip; the driver code speaks the SD protocol. |
 | "The microphone may belong to the main chip." | It belongs to the USB-audio chip. | Recording in USB DAC mode followed taps on the capsule; the main chip's inputs stayed silent. |

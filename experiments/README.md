@@ -12,7 +12,7 @@ answer was yes, no code of our own went onto it.
 
 | Date | Step | Result |
 |---|---|---|
-| 2026-11-17 | [Find a way into the loader](loader_entry.md) | hold D-pad Right and Power with USB connected |
+| 2026-11-17 | [Find a way into the loader](loader_entry.md) | hold D-pad Right and Power with USB connected; since 2027-01-01 also by software, from our own firmware |
 | 2026-11-17 | Full backup of the readable flash, 476 MiB | the factory firmware was in both copies |
 | 2026-11-17 | Write test: one unused sector, pattern, restore | reads back correctly |
 | 2026-11-18 | Rewrite both firmware copies with their own bytes | identical afterwards |
