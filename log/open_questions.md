@@ -9,7 +9,7 @@ What is unknown, and what would settle it. If you can answer one, see [Contribut
 | Where does the two-second slow USB phase at every start come from? By their code, neither the boot ROM nor the loader starts USB there. | a USB capture of a start |
 | Can the player start from a microSD card when its internal loader is damaged? The boot ROM has the code for it. | a test on a player whose loader is already broken |
 | Does a small custom image really lose the fallback to the second copy, as the code says? | the [fallback test](../experiments/fallback_test.md) with an image that states less than 14 MiB |
-| Does the [software way into the loader](../experiments/loader_entry.md) work from the official firmware? From our own firmware it does. | send the command again and watch for `2207:262d` after the slow phase |
+| Why doesn't the [software way into the loader](../experiments/loader_entry.md#what-is-still-open) work from the official firmware? From our own firmware it does. | the USB settings the official firmware leaves at the restart, compared with those after a power-on |
 | How does a player in loader mode behave on battery? | the code predicts it stays on, with a black screen, until the 8-second reset |
 | Which part makes the 8-second reset? | an oscilloscope on the power-hold and reset lines during a long press |
 

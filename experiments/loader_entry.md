@@ -49,8 +49,12 @@ reading test logs now need no button [measured, 2027-01-02, one player].
 
 ## What is still open
 
-Does the command work with the **official firmware**? We haven't tried it again since November. The two faults above don't explain those failures: the official
-firmware's code puts the USB settings back and stops the watchdog's clock before it restarts [AP30, code].
+**Why does the command fail with the official firmware?** We tried it again three times with V1.8.3, connected as a USB disk [measured, 2027-01-02, one player, one Linux
+laptop]. Each time the firmware accepted the command, the screen went black and the disk disappeared, but `2207:262d` never came: not within 60 s in the first try,
+nor within about 30 s in the other two. Pulling the cable and plugging it in again didn't help, neither at once nor after a minute. Holding Power for about 8 s started the player normally.
+
+It looks like what our own firmware did before the corrections, but nothing shows that the cause is the same. By its code, the official firmware puts the USB settings
+back and stops the watchdog's clock before it restarts [AP30, code]. So with the official firmware, the buttons are the way in.
 
 ## Lessons
 
